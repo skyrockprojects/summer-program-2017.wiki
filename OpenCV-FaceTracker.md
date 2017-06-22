@@ -1,7 +1,7 @@
-* **1. OpenCV face and object tracking**
+* **OpenCV face and object tracking**
 
-* **2. implement FaceTracker with Tilt and Pan Camera with arduino**
+* **implement FaceTracker with Tilt and Pan Camera with arduino**
 
-* **3. Tilt & Pan Camera OpenCV by OpenMV**
+* **Tilt & Pan Camera OpenCV by OpenMV**
 
-* **4. Tilt & Pan Camera OpenCV by RaspberryPi with PiCam**
+* **Tilt & Pan Camera OpenCV by RaspberryPi with PiCam**
