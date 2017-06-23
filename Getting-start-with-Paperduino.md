@@ -88,4 +88,8 @@ also other type of wires can be used             </td>
 ![](https://raw.githubusercontent.com/skyrockprojects/summer-program-2017/master/paperduino/paperduinotiny-bottom.png)
 
 
+### [Burn the Bootloader](https://web.archive.org/web/20160101214950/http://www.paperduino.eu/doku.php?id=burning_bootloader)
+from internet archive website. 
+
+
 
