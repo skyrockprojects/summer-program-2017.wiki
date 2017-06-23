@@ -73,7 +73,7 @@ cv2.destroyAllWindows()`
 <li>An interesting interview regarding Face Detection by <a href="http://www.makematics.com/research/viola-jones/">Adam Harvey</a></li>
 </ol>
 
-_The article above is refereed from OpenCV official Documents. _
+**The article above is refereed from OpenCV official Documents.**
 
 ## implement FaceTracker with Tilt and Pan Camera with arduino
 
