@@ -39,9 +39,9 @@ Please do not put your values of parts here. Maybe other values of resistors, ca
 * C2 	   1 	        El. capacitor 10uF/16V
 * R1,R2,R5 3 	        Resistor 1k5 - 1500 Ohms
 * R3,R4    2 	        Resistor 22 Ohm
-* 	   1  	        Jumper
-* 	   1 	        few cm of ribon cable, also other type of wires can be used
-* 	   1 	        Short USB type A-B cable 
+
+and jumper, wire, USB CABLE TYPE A-B
+
 ***
 
 
