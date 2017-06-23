@@ -93,13 +93,15 @@ coming soon
 
 ### Send or receive your data <-> other softwares or devices
 
-with Open Sound Control protocol(OSC)
+**Open Sound Control protocol(OSC)**
   
 Max/Msp code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/maxmsp_demo/osc%26serialport.maxpat)
 
 Description:
 
-with Wifi ESP 8266 module and Basic serial communication  
+**Wifi ESP 8266 module**
+
+**Basic serial communication**  
 
 Description:
 
