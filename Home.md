@@ -52,18 +52,18 @@ Now for our final creative task, challenge or whatever you want to call it - we 
 
 Have fun experimenting! 
 
-
-
- 
-
-Now, as for p5.js, you can review its principles and examples here: INSERT LINK
-
-
-
 <b>Max Resources</b>: 
 Every native object (useful for searching for words about what you want to do): https://docs.cycling74.com/max7/vignettes/thesaurus
 
 Odd humor but very intelligent tutorials: https://www.youtube.com/playlist?list=PLD45EDA6F67827497
+
+ 
+<b>p5.js Resources</b>: 
+Now, as for p5.js, you can review its principles and examples here: INSERT LINK
+
+Here's the official site materials - quite useful: https://p5js.org/reference/
+https://p5js.org/tutorials/
+https://p5js.org/examples/
 
 
 
