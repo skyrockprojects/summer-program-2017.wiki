@@ -157,3 +157,7 @@ Sometimes checking for one condition is not enough. You are required to check fo
 
 What strategy will you follow to make the person reach their destination?
 
+#### 5.3 Conditionals: else
+[Click here](https://blockly-games.appspot.com/maze?lang=en&level=9&skin=0) to view an even more advanced problem. Do you notice an if block which also has a slot for 'else'? There will be scenarios where you want to take an action only if a certain condition is NOT met. For instance, in the current problem, you want to go straight whenever possible. You want to check for left or right turns ONLY when you can't go straight ahead. In such a scenario, you can use the 'else' block.
+
+Let's work on a [challenging problem](https://blockly-games.appspot.com/maze?lang=en&level=10&skin=0) to apply what you have learnt so far. 
