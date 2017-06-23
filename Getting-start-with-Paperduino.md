@@ -26,7 +26,7 @@ datasheet: http://www.atmel.com/images/atmel-2586-avr-8-bit-microcontroller-atti
 Please do not put your values of parts here. Maybe other values of resistors, capacitors works in this circuit. Values listed here are tested in many pcs of Paperduino Tiny.
 
 ***
-`<div class="table sectionedit2"><table class="inline">
+<div class="table sectionedit2"><table class="inline">
 	<tbody><tr class="row0">
 		<th class="col0 leftalign"> Image                    </th><th class="col1 leftalign"> Part   </th><th class="col2 leftalign"> Quantity    </th><th class="col3">Value </th>
 	</tr>
@@ -82,7 +82,7 @@ also other type of wires can be used             </td>
 	<tr class="row16">
 		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=cable.jpg" class="media" title="cable.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=610ed3&amp;media=cable.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 leftalign">    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Short USB type A-B cable            </td>
 	</tr>
-</tbody></table></div>`
+</tbody></table></div>
 
 ***
 
