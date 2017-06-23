@@ -90,7 +90,7 @@ Description:
 
 coming soon
 
-### Send or receive your data to other softwares or devices
+### Send or receive your data <-> other softwares or devices
 
 with Open Sound Control protocol(OSC)
   
