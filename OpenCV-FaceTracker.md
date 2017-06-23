@@ -65,7 +65,6 @@ cv2.destroyAllWindows()`
 <p> Result looks like below:</p>
 
 ![](http://docs.opencv.org/trunk/face.jpg)
-![](https://www.google.com.tw/search?q=happy+harcode&client=firefox-b-ab&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiJgvKpu9PUAhUDtpQKHbYCA40Q_AUICigB&biw=1686&bih=689#imgrc=ArNCnHh6O0ACFM:)
 ![](https://i.ytimg.com/vi/eLrNVppByAU/hqdefault.jpg)
 
  <h3>Additional Resources </h3>
