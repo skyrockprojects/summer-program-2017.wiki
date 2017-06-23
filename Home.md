@@ -24,7 +24,35 @@ Now a little task - open the next version (INSERT LINK)
 
 You can see now it is set up for two sensors - have a try. Sounds nice and harmonic, but let's change one of the sensors so that it controls amplitude (volume). How will you do this? You have options. Try using some of the objects we previously discussed with [live.gain], [gain] and [~* 1.]. A good idea would be to open the help files of these objects and see what the ranges of their parameters are - be careful with amplitude!
 
-Super, it's a pretty cool patch now, but it's a bit big and sprawling. Plus, what if we want to change scales or the pitch? We'd have to individually change each object and message - that's not so great! We can do better. Open the final version (INSERT LINK). This is a bit more advanced, so we won't go into details here, but see that now the patch is neater and we can select scales from a menu and change on the fly!  
+Super, it's a pretty cool patch now, but it's a bit big and sprawling. Plus, what if we want to change scales or the pitch? We'd have to individually change each object and message - that's not so great! We can do better. Open the final version (INSERT LINK). 
+
+This is a bit more advanced, so we won't go into all the details here, but see that now the patch is neater and we can select scales from a menu and change on the fly! Choose a scale from the [umenu] object and double-click the [coll] - you can see that all of the pitch ratios for the scale are loaded into the [coll] object and passed out to the [expr] object. The [% 7] and [/ 7] objects ensure that each note of the scale is repeated an octave higher or lower, depending on our distance data. Even better is that the number 7 can be automatically changed as well - load the "sruti" scale and see (this is a classical Indian scale with 22 notes).    
+
+Let's be creative ourselves, and either add a new scale or even invent one! Edit one of the scale files in [coll] and save it as a .txt file with a different name. You can add as many pitch ratios as you want, but keep the format (numbers, spacing and ;) exactly the same or it won't work. (Note: if you are wondering why we are using pitch ratios (e.g. 3/2 for a fifth note) instead of whole numbers, see here: https://www.teoria.com/en/articles/temperaments/
+
+We can now use any ratio-based scale system that was ever invented (or yet to be invented) in our program! That's impressive, and we can be happy with this patch as a good one to use and develop further if we wanted. But what if we want to do something something totally different, like control some visuals or videos with our instrument.. can we?
+
+The answer is of course of course. Open the following patch: (INSERT LINK). This should look similar to the setup of the other patches, until we look inside the [p theremin] subpatcher. What we see now is a setup to control a video file by separating its sound and visual components. Follow the instructions to load the files and begin testing the sensors. We can now see that the sound and visual elements are decoupled (separated), meaning we can do things like play the video backwards at half-speed but the sound forward at 10x speed!
+
+Yet, if we look below we see there are more effects, and while we can control them with our keyboards, we don't have enough sensors or hands by ourselves to control them simultaneously. Too bad? Not at all. Open the [mira_control] subpatch and you'll see large [slider] objects which also control the effects. Now open the Package Manager from the File tab. Go to Mira and click launch. Connect your phone or tablet to the same internet network as your computer and, on your phone or tablet, go to the http address Mira displays. You can now control these sliders from your phone - in fact anyone can, simultaneously!
+
+So, we can see there's a lot of potential in the Max programming environment, but let's turn our attention to p5.js. You may wonder why we should use a scripting language when it seems faster to use a program like Max or even something totally pre-built like Photoshop - it is a good question with many answers. One thing to consider though is that writing your own program allows us to be very specific in what we want and in our understanding of how a program really works. And yes, we can certainly use our sensor in p5.js as well.
+
+To do this, we will need to setup a simple server in our terminal. Download, save and copy the file directory of this program: (INSERT LINK). 
+
+Then run this in the terminal: <font color="blue">http-server -c-1 -p 8080</font> and copy and paste the 1st "available on" address in your browser. In the program, our sensor can control trails and scale of the shapes - have a little fun and then see if you can find where in the program the sensor data values are being passed to.
+
+For our final example, we are going move away from our ultransonic sensor (finally, you might say!) and look at another way of obtaining data for creativity: computer vision and optical flow.
+
+Computer vision is how a computer "sees" an image or video by the data contained in pixels, and optical flow works by comparing the change in pixel values from each frame and the previous frame. For example, imagine we are going to take two pictures of a scene. In the first picture, a man walking is in the left side of the photo. In the second picture, he is further to the right side. For the computer, this means the pixel values of the man has moved from the left in the first picture to the right in the second picture. This is then computed as "optical flow" and the movement is from left to right. Let's try for ourselves.
+
+Open the following file and run it on the server just like the last one: (INSERT LINK). Move your hand or whatever around - we can see lines being drawn for the direction of movement. Looks cool by itself, but this info can be used for even more later! 
+
+Now for our final creative task, challenge or whatever you want to call it - we are going to hide the video and just keep the optical flow by commenting out this section <font color="blue">//img = image(cap, 0, 0, width, height);</font> Instead of having the optical flow data draw lines, let's have it make some other shapes or effects. Be sure you understand how the lines are actually being drawn, and go here to look at implementing some other options: https://p5js.org/reference/#group-Shape
+
+Have fun experimenting! 
+
+
 
  
 
