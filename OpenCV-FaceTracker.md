@@ -67,7 +67,6 @@ cv2.destroyAllWindows()
 
 <p> Result looks like below:</p>
 
-![](https://s3.amazonaws.com/bit-photos/large/3567466.jpeg)
 ![](http://docs.opencv.org/trunk/face.jpg)
 ![](https://i.ytimg.com/vi/eLrNVppByAU/hqdefault.jpg)
 
