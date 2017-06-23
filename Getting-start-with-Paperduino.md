@@ -44,6 +44,9 @@ R3,R4 	 2 	        Resistor 22 Ohm
 	 1 	        Jumper
 	 1 	        few cm of ribon cable, also other type of wires can be used
 	 1 	        Short USB type A-B cable 
+
+***
+
 _____________________________________________________________
 
 
