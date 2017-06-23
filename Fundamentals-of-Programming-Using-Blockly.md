@@ -1,9 +1,9 @@
-### What is Blockly
+### 1. What is Blockly
 Blockly is a platform created by Google that allows users to create a program without actually typing out the entire thing. It's a great way to learn fundamentals of programming without getting bogged down by details like syntax or executing files.
 
 ---
 
-### Creating our first program in Blockly
+### 2. Creating our first program in Blockly
 Let's write our first program using Blockly. [Click here](https://blockly-games.appspot.com/turtle?lang=en&level=1) to go to the page where you will be creating programs. On the left side of the screen, you should see a square with a round circle at its bottom left corner. That little square is actually a very obedient turtle. It will follow whatever instructions we give it. We want the turtle to walk along the edges of the square and return to the same location. 
 Note: Each side of square is 100 units long.
 
@@ -35,7 +35,7 @@ You can create the above solution by dragging in seven block and arranging them 
 
 ---
 
-### Improving upon our program
+### 3. Improving upon our program
 
 #### Identifying the problem
 The program we created in the last section works perfectly. If you wanted to move the turtle along a pentagon, we could use the following instructions:
@@ -56,7 +56,10 @@ What if we wanted the turtle to move along the edges of a polygon with 100 edges
 
 **Discussion**: What do you think could be a possible solution?
 
-#### Fundamental element of programming: **loops**
+
+> ### Fundamental element of programming: **loops**
+
+
 As you might have guessed, we can condense the instructions to traverse the edges of square into three lines:
 
 ```
@@ -88,3 +91,59 @@ Click on the text that says 'Loops' that drag the block into the white area. Fro
 Click 'Run Program' once you have set the blocks in place and voila! the turtle moves along the square edges with just three blocks instead of seven.
 
 You are ready to move on to create more complicated programs now.
+
+---
+
+### 4. Using loops in a different way
+
+In the last section, while using loops you already knew the number of times you wanted to run the loop. For example, for making the turtle traverse the edges of a hexagon, you know in advance you want to run the loop six times. There might be situations where you have to use a loop without knowing the exact number of times to run the loop. For example, if you know your destination is to the north but you don't know how far is it, you will repeat the action of taking one step in the north direction **until** you reach your destination. You didn't know the exact number of times to repeat the loop at the time you started walking. In this scenario, your set of instructions looked somewhat like:
+
+```
+repeat until i reach destination:
+   take a step in north direction
+```
+
+Let's see an example where you will create a program using this approach. Click [here](https://blockly-games.appspot.com/maze?lang=en&level=4&skin=0) to view the problem. You need to help the person to reach their destination. 
+
+**Discussion**: You can actually count the number of steps needed to take in each direction to reach the destination. However, is this the best approach? What if the destination is quite far?
+
+Here are the instructions you will follow:
+
+```
+Repeat until person reaches destination:
+  * move forward
+  * turn left
+  * move forward
+  * turn right
+```
+
+> Note that this set of blocks will work for any distance as long as the path follows the same pattern. Hence, we are exploiting the same pattern which is independent of distance to write better code. 
+
+---
+
+### 5. Conditionals
+
+[Click here](https://blockly-games.appspot.com/maze?lang=en&level=6&skin=0) to view our next challenge. The nature of the problem remains the same: we need to help the person navigate through the maze to reach their destination by giving clear and concise instructions. 
+
+**Discussion**: In this problem, note that we have to instruct the person to turn left only when there is a path to the left. What are some other situations where you need to take an action only under a certain condition?
+
+In this problem, we see a new kind of block: ```if path to the left```. This block will come in handy to check for a condition and when that condition is satisfied, take an appropriate action. In this case, the condition is whether or not there is a path to the left. If there is a path to the left, we instruct the person to turn left. 
+
+Using blocks like 'if' or doing something only under a certain condition is known as using **conditionals** in programming jargon. 
+
+> Conditionals are another fundamental element of programming
+
+Coming back to the problem, the set of instructions is pretty straight-forward:
+
+```
+Until person reaches destination:
+  * if there is path ahead:
+    * move forward
+  * if there is path to the left:
+    * turn left
+```
+
+Now let's get to a more complicated problem and learn how to use conditionals to solver harder problems.
+
+#### Conditionals: advanced problem
+[Click here](https://blockly-games.appspot.com/maze?lang=en&level=7&skin=0) to work on the next problem.
