@@ -145,5 +145,15 @@ Until person reaches destination:
 
 Now let's get to a more complicated problem and learn how to use conditionals to solver harder problems.
 
-#### Conditionals: advanced problem
+#### 5.1 Conditionals: Advanced Problem
 [Click here](https://blockly-games.appspot.com/maze?lang=en&level=7&skin=0) to work on the next problem.
+
+**Discussion**: What conditions will you check for to turn the person in the correct direction? Note that you are allowed to use the if condition only twice. 
+
+In the current problem, we can check if there is a path to the left or to the right. However, as you might have found out, to get to the destination in shortest time, the person has to take a right turn whenever possible. Hence we will only check for a right turn and not check for a left turn.
+
+#### 5.2 Conditionals: Checking for more than one conditions
+Sometimes checking for one condition is not enough. You are required to check for more than one conditions. [Click here](https://blockly-games.appspot.com/maze?lang=en&level=8&skin=0) to work on a problem which will require you to check for left turn as well as right turn.
+
+What strategy will you follow to make the person reach their destination?
+
