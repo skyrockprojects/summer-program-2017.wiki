@@ -74,8 +74,8 @@ cv2.destroyAllWindows()`
 
 This article is refereed from OpenCV official Documents. 
 
-* **implement FaceTracker with Tilt and Pan Camera with arduino**
+## implement FaceTracker with Tilt and Pan Camera with arduino
 
-* **Tilt & Pan Camera OpenCV by OpenMV**
+## Tilt & Pan Camera OpenCV by OpenMV
 
-* **Tilt & Pan Camera OpenCV by RaspberryPi with PiCam**
+## Tilt & Pan Camera OpenCV by RaspberryPi with PiCam
