@@ -39,7 +39,14 @@ Boosted Cascade of Simple Features" in 2001. It is a machine learning based appr
 <p>Authors' detector had 6000+ features with 38 stages with 1, 10, 25, 25 and 50 features in first five stages. (Two features in the above image is actually obtained as the best two features from Adaboost). According to authors, on an average, 10 features out of 6000+ are evaluated per sub-window.</p>
 <p>So this is a simple intuitive explanation of how Viola-Jones face detection works. Read paper for more details or check out the references in Additional Resources section.</p>
 <h3>Haar-cascade Detection in OpenCV </h3>
-<p>OpenCV comes with a trainer as well as detector. If you want to train your own classifier for any object like car, planes etc. you can use OpenCV to create one. Its full details are given here: <a class="el" href="../../dc/d88/tutorial_traincascade.html">Cascade Classifier Training</a>.</p>
+<p>OpenCV comes with a trainer as well as detector. If you want to train your own classifier for any object like car, planes etc. you can use OpenCV to create one. Its full details are given here: <a class="el" href="../../dc/d88/tutorial_traincascade.html">Cascade Classifier Training</a>.</p><p>Here we will deal with detection. OpenCV already contains many pre-trained classifiers for face, eyes, smile etc. Those XML files are stored in opencv/data/haarcascades/ folder. Let's create face and eye detector with OpenCV.</p><p>First we need to load the required XML classifiers. Then load our input image (or video) in grayscale mode. </p>
+
+`import numpy as np
+import cv2
+face_cascade = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
+eye_cascade = cv2.CascadeClassifier('haarcascade_eye.xml')
+img = cv2.imread('sachin.jpg')
+gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)`
 
  <h3>Additional Resources </h3>
 <ol type="1">
