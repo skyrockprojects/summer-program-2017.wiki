@@ -61,8 +61,8 @@ for (x,y,w,h) in faces:
         cv2.rectangle(roi_color,(ex,ey),(ex+ew,ey+eh),(0,255,0),2)
 cv2.imshow('img',img)
 cv2.waitKey(0)
-cv2.destroyAllWindows()`
-
+cv2.destroyAllWindows()
+```
 <p> Result looks like below:</p>
 
 ![](http://docs.opencv.org/trunk/face.jpg)
