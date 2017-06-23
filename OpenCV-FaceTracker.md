@@ -101,6 +101,10 @@ Description:
 
 **Wifi ESP 8266 module**
 
+Description:
+
+Coming soon.
+
 **Basic serial communication**  
 
 Description:
