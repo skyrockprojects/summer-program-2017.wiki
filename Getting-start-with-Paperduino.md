@@ -26,7 +26,6 @@ datasheet: http://www.atmel.com/images/atmel-2586-avr-8-bit-microcontroller-atti
 Please do not put your values of parts here. Maybe other values of resistors, capacitors works in this circuit. Values listed here are tested in many pcs of Paperduino Tiny.
 
 ***
-  Part 	   Quantity 	Value
 * P1 	   1 	        ATtiny85 with bootloader
 * P1 	   1 	        DIL 8 socket
 * P2 	   1 	        Pin header 2.54mm 8 + 2 pin
@@ -43,7 +42,6 @@ Please do not put your values of parts here. Maybe other values of resistors, ca
 * 	   1  	        Jumper
 * 	   1 	        few cm of ribon cable, also other type of wires can be used
 * 	   1 	        Short USB type A-B cable 
-
 ***
 
 
