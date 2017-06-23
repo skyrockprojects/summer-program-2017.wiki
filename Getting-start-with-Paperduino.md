@@ -26,21 +26,63 @@ datasheet: http://www.atmel.com/images/atmel-2586-avr-8-bit-microcontroller-atti
 Please do not put your values of parts here. Maybe other values of resistors, capacitors works in this circuit. Values listed here are tested in many pcs of Paperduino Tiny.
 
 ***
-* P1   ATtiny85 with bootloader   *1
-* P1   DIL 8 socket               *1
-* P2 	   1 	        Pin header 2.54mm 8 + 2 pin
-* D1 	   1 	        Diode 1N4148
-* D2,D3    2 	        Zener diode 3V6
-* D4 	   1 	        LED
-* D5 	   1 	        LED
-* J1 	   1 	        USB B socket
-* S1 	   1 	        TACT Switch
-* C1 	   1 	        Ceramic capacitor 100nF
-* C2 	   1 	        El. capacitor 10uF/16V
-* R1,R2,R5 3 	        Resistor 1k5 - 1500 Ohms
-* R3,R4    2 	        Resistor 22 Ohm
-
-and jumper, wire, USB CABLE TYPE A-B
+`<div class="table sectionedit2"><table class="inline">
+	<tbody><tr class="row0">
+		<th class="col0 leftalign"> Image                    </th><th class="col1 leftalign"> Part   </th><th class="col2 leftalign"> Quantity    </th><th class="col3">Value </th>
+	</tr>
+	<tr class="row1">
+		<td class="col0 leftalign"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=attiny85.jpg" class="media" title="attiny85.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=06ffe2&amp;media=attiny85.jpg" class="media" alt="" width="100"></a>    </td><td class="col1 centeralign">  P1    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> ATtiny85  with <strong>bootloader</strong><br>
+<a href="/web/20140410045506/http://paperduino.eu:80/doku.php?id=burning_bootloader" class="wikilink1" title="burning_bootloader">Burning bootloader</a><br>
+<a href="https://web.archive.org/web/20140410045506/https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=RDT49W6WABBZ8" class="urlextern" title="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&amp;hosted_button_id=RDT49W6WABBZ8" rel="nofollow">Buy preprogrammed ATtiny85</a>      </td>
+	</tr>
+	<tr class="row2">
+		<td class="col0 leftalign"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=dil8.jpg" class="media" title="dil8.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=a87866&amp;media=dil8.jpg" class="media" alt="" width="100"></a>        </td><td class="col1 centeralign">  P1    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> DIL 8 socket     </td>
+	</tr>
+	<tr class="row3">
+		<td class="col0 leftalign"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=2.54mm-pin-header-single-row.jpg" class="media" title="2.54mm-pin-header-single-row.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=9800f5&amp;media=2.54mm-pin-header-single-row.jpg" class="mediacenter" alt="" width="100"></a>        </td><td class="col1 centeralign">  P2    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Pin header 2.54mm 8 + 2 pin     </td>
+	</tr>
+	<tr class="row4">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=zener-diode.jpg" class="media" title="zener-diode.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=6f6225&amp;media=zener-diode.jpg" class="media" alt="" width="100"></a> </td><td class="col1 centeralign">  D1    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Diode 1N4148                </td>
+	</tr>
+	<tr class="row5">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=zener-diode.jpg" class="media" title="zener-diode.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=6f6225&amp;media=zener-diode.jpg" class="media" alt="" width="100"></a> </td><td class="col1 centeralign">  D2,D3  </td><td class="col2 centeralign">   2         </td><td class="col3 leftalign"> Zener diode 3V6                </td>
+	</tr>
+	<tr class="row6">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=led3mm-green.jpg" class="media" title="led3mm-green.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=664113&amp;media=led3mm-green.jpg" class="media" alt="" width="100"></a> </td><td class="col1 centeralign">  D4   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> LED               </td>
+	</tr>
+	<tr class="row7">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=led3mm-red.jpg" class="media" title="led3mm-red.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=3e72d4&amp;media=led3mm-red.jpg" class="media" alt="" width="100"></a> </td><td class="col1 centeralign">  D5   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> LED               </td>
+	</tr>
+	<tr class="row8">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=usb-connector-1x90.jpg" class="media" title="usb-connector-1x90.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=525600&amp;media=usb-connector-1x90.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  J1   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> USB B socket              </td>
+	</tr>
+	<tr class="row9">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=tactsw.jpg" class="media" title="tactsw.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=b6ae0f&amp;media=tactsw.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  S1   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> TACT Switch              </td>
+	</tr>
+	<tr class="row10">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=cap-100nf.jpg" class="media" title="cap-100nf.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=01e99d&amp;media=cap-100nf.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  C1   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Ceramic capacitor 100nF             </td>
+	</tr>
+	<tr class="row11">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=10uf.jpg" class="media" title="10uf.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=c06fb1&amp;media=10uf.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  C2   </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> El. capacitor 10uF/16V             </td>
+	</tr>
+	<tr class="row12">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=cfr-50jb-1k5.jpg" class="media" title="cfr-50jb-1k5.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=6c8aa3&amp;media=cfr-50jb-1k5.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  R1,R2,R5   </td><td class="col2 centeralign">   3         </td><td class="col3 leftalign"> Resistor 1k5 - 1500 Ohms            </td>
+	</tr>
+	<tr class="row13">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=cfr-50jb-22r.jpg" class="media" title="cfr-50jb-22r.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=a176d1&amp;media=cfr-50jb-22r.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 centeralign">  R3,R4   </td><td class="col2 centeralign">   2         </td><td class="col3 leftalign"> Resistor 22 Ohm             </td>
+	</tr>
+	<tr class="row14">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=jumper.jpg" class="media" title="jumper.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=a86deb&amp;media=jumper.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 leftalign">    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Jumper             </td>
+	</tr>
+	<tr class="row15">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=riboncable.jpg" class="media" title="riboncable.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=99c9bf&amp;media=riboncable.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 leftalign">    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> few cm of ribon cable<br>
+for example from old PC wires<br>
+also other type of wires can be used             </td>
+	</tr>
+	<tr class="row16">
+		<td class="col0"><a href="/web/20140410045506/http://paperduino.eu:80/lib/exe/detail.php?id=parts_needed&amp;media=cable.jpg" class="media" title="cable.jpg"><img src="/web/20140410045506im_/http://paperduino.eu:80/lib/exe/fetch.php?w=100&amp;tok=610ed3&amp;media=cable.jpg" class="mediacenter" alt="" width="100"></a> </td><td class="col1 leftalign">    </td><td class="col2 centeralign">   1         </td><td class="col3 leftalign"> Short USB type A-B cable            </td>
+	</tr>
+</tbody></table></div>`
 
 ***
 
