@@ -26,8 +26,8 @@ datasheet: http://www.atmel.com/images/atmel-2586-avr-8-bit-microcontroller-atti
 Please do not put your values of parts here. Maybe other values of resistors, capacitors works in this circuit. Values listed here are tested in many pcs of Paperduino Tiny.
 
 ***
-* P1 	   1 	        ATtiny85 with bootloader
-* P1 	   1 	        DIL 8 socket
+* P1   ATtiny85 with bootloader   *1
+* P1   DIL 8 socket               *1
 * P2 	   1 	        Pin header 2.54mm 8 + 2 pin
 * D1 	   1 	        Diode 1N4148
 * D2,D3    2 	        Zener diode 3V6
