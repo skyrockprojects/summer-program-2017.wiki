@@ -77,6 +77,38 @@ cv2.destroyAllWindows()`
 
 ## implement FaceTracker with Tilt and Pan Camera with arduino
 
+**By python 2 with arduino**
+
+python code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/proto.py)
+
+arduino code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/f2f.ino)
+
+Description:
+
+coming soon
+
+### Send or receive your data to other softwares or devices
+
+with Open Sound Control protocol(OSC)
+  
+Max/Msp code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/maxmsp_demo/osc%26serialport.maxpat)
+
+Description:
+
+with Wifi ESP 8266 module and Basic serial communication  
+
+Description:
+
 ## Tilt & Pan Camera OpenCV by OpenMV
+
+[OpenMV](https://github.com/openmv/openmv)
+
+OpenMv is a module which build with camera, and it's ready to use with MicroPython. OpenMV cameras are programmable in Python3 and come with an extensive set of image processing functions such as face detection and tracking, keypoints descriptor, color blobs tracking, QR and Bar codes support, AprilTags, GIF and MJPEG recording and much more.
+
+You can find the sample code: [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/FacePanTilt_openmv.py)
+
+**Implement with Wifi sheild:**
+
+Coming soon.
 
 ## Tilt & Pan Camera OpenCV by RaspberryPi with PiCam
