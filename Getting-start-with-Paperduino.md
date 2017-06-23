@@ -26,23 +26,23 @@ datasheet: http://www.atmel.com/images/atmel-2586-avr-8-bit-microcontroller-atti
 Please do not put your values of parts here. Maybe other values of resistors, capacitors works in this circuit. Values listed here are tested in many pcs of Paperduino Tiny.
 
 ***
-* Part 	 Quantity 	Value
-* P1 	 1 	        ATtiny85 with bootloader
-* P1 	 1 	        DIL 8 socket
-* P2 	 1 	        Pin header 2.54mm 8 + 2 pin
-* D1 	 1 	        Diode 1N4148
-* D2,D3  2 	        Zener diode 3V6
-* D4 	 1 	        LED
-* D5 	 1 	        LED
-* J1 	 1 	        USB B socket
-* S1 	 1 	        TACT Switch
-* C1 	 1 	        Ceramic capacitor 100nF
-* C2 	 1 	        El. capacitor 10uF/16V
+  Part 	   Quantity 	Value
+* P1 	   1 	        ATtiny85 with bootloader
+* P1 	   1 	        DIL 8 socket
+* P2 	   1 	        Pin header 2.54mm 8 + 2 pin
+* D1 	   1 	        Diode 1N4148
+* D2,D3    2 	        Zener diode 3V6
+* D4 	   1 	        LED
+* D5 	   1 	        LED
+* J1 	   1 	        USB B socket
+* S1 	   1 	        TACT Switch
+* C1 	   1 	        Ceramic capacitor 100nF
+* C2 	   1 	        El. capacitor 10uF/16V
 * R1,R2,R5 3 	        Resistor 1k5 - 1500 Ohms
-* R3,R4  2 	        Resistor 22 Ohm
-* 	 1 	        Jumper
-* 	 1 	        few cm of ribon cable, also other type of wires can be used
-* 	 1 	        Short USB type A-B cable 
+* R3,R4    2 	        Resistor 22 Ohm
+* 	   1  	        Jumper
+* 	   1 	        few cm of ribon cable, also other type of wires can be used
+* 	   1 	        Short USB type A-B cable 
 
 ***
 
