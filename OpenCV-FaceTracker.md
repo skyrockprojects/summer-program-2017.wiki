@@ -10,11 +10,8 @@
   OpenCV is an Image Processing library created by Intel and maintained by Willow Garage. It's available for C, C++, and Python and several creative programming languages. (ex. Processing, Max/Msp/Jitter, C++ base - Openframeworks & Cinder ... etc.), It's an open-source library and easy to use and many good resources. 
 
 
-***
 
-* **OpenCV face-detection and object tracking**
-
-***
+## OpenCV face-detection and object tracking
 
 <h3>Goal </h3>
 <p>In this session,</p>
@@ -45,12 +42,7 @@ image</div></div>
 <p>So this is a simple intuitive explanation of how Viola-Jones face detection works. Read paper for more details or check out the references in Additional Resources section.</p>
 <h3>Haar-cascade Detection in OpenCV </h3>
 <p>OpenCV comes with a trainer as well as detector. If you want to train your own classifier for any object like car, planes etc. you can use OpenCV to create one. Its full details are given here: <a class="el" href="../../dc/d88/tutorial_traincascade.html">Cascade Classifier Training</a>.</p>
-<p>Here we will deal with detection. OpenCV already contains many pre-trained classifiers for face, eyes, smile etc. Those XML files are stored in opencv/data/haarcascades/ folder. Let's create face and eye detector with OpenCV.</p>
-<p>First we need to load the required XML classifiers. Then load our input image (or video) in grayscale mode. </p><div class="fragment"><div class="line"><span class="keyword">import</span> numpy <span class="keyword">as</span> np</div><div class="line"><span class="keyword">import</span> cv2</div><div class="line"></div><div class="line">face_cascade = cv2.CascadeClassifier(<span class="stringliteral">'haarcascade_frontalface_default.xml'</span>)</div><div class="line">eye_cascade = cv2.CascadeClassifier(<span class="stringliteral">'haarcascade_eye.xml'</span>)</div><div class="line"></div><div class="line">img = cv2.imread(<span class="stringliteral">'sachin.jpg'</span>)</div><div class="line">gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)</div></div><!-- fragment --><p> Now we find the faces in the image. If faces are found, it returns the positions of detected faces as Rect(x,y,w,h). Once we get these locations, we can create a ROI for the face and apply eye detection on this ROI (since eyes are always on the face !!! ). </p><div class="fragment"><div class="line">faces = face_cascade.detectMultiScale(gray, 1.3, 5)</div><div class="line"><span class="keywordflow">for</span> (x,y,w,h) <span class="keywordflow">in</span> faces:</div><div class="line">    cv2.rectangle(img,(x,y),(x+w,y+h),(255,0,0),2)</div><div class="line">    roi_gray = gray[y:y+h, x:x+w]</div><div class="line">    roi_color = img[y:y+h, x:x+w]</div><div class="line">    eyes = eye_cascade.detectMultiScale(roi_gray)</div><div class="line">    <span class="keywordflow">for</span> (ex,ey,ew,eh) <span class="keywordflow">in</span> eyes:</div><div class="line">        cv2.rectangle(roi_color,(ex,ey),(ex+ew,ey+eh),(0,255,0),2)</div><div class="line"></div><div class="line">cv2.imshow(<span class="stringliteral">'img'</span>,img)</div><div class="line">cv2.waitKey(0)</div><div class="line">cv2.destroyAllWindows()</div></div><!-- fragment --><p> Result looks like below:</p>
-<div class="image">
-<img src="../../face.jpg" alt="face.jpg">
-<div class="caption">
-image</div></div>
+
  <h3>Additional Resources </h3>
 <ol type="1">
 <li>Video Lecture on <a href="http://www.youtube.com/watch?v=WfdYYNamHZ8">Face Detection and Tracking</a></li>
