@@ -83,6 +83,9 @@ also other type of wires can be used             </td>
 </tbody></table></div>
 
 ***
+![](https://raw.githubusercontent.com/skyrockprojects/summer-program-2017/master/paperduino/paperduino.jpg)
+![](https://raw.githubusercontent.com/skyrockprojects/summer-program-2017/master/paperduino/paperduinotiny-top.png)
+![](https://raw.githubusercontent.com/skyrockprojects/summer-program-2017/master/paperduino/paperduinotiny-bottom.png)
 
 
 
