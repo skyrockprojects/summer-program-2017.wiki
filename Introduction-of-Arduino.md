@@ -8,15 +8,15 @@
 
 [4. Step-by-Step Explanation & Building of New Model](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#4-step-by-step-explanation--building-of-new-model)
 
-* [4.1 Step 1. Prepare the Arduino and board]()
-* [4.2 Step 2. Place the button]()
-* [4.3 Step 3. Link voltage 5V to “+”]()
-* [4.4 Step 4. Link ground to “-”]()
-* [4.5 Step 5. Link voltage to push button]()
-* [4.6 Step 6. Place **Resistor**]()
-* [4.7 Step 7. Link push button to digital pin2]()
-* [4.8 Step 8. Add code]()
-* [4.9 Step 9. Run the code]()
+* [4.1 Step 1. Prepare the Arduino and board](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#41-step-1-prepare-the-arduino-and-board)
+* [4.2 Step 2. Place the button](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#42-step-2-place-the-button)
+* [4.3 Step 3. Link voltage 5V to “+”](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#43-step-3-link-voltage-5v-to-)
+* [4.4 Step 4. Link ground to “-”](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#44-step-4-link-ground-to--)
+* [4.5 Step 5. Link voltage to push button](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#45-step-5-link-voltage-to-push-button)
+* [4.6 Step 6. Place **Resistor**](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#46-step-6-place-resistor)
+* [4.7 Step 7. Link push button to digital pin2](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#47-step-7-link-push-button-to-digital-pin2)
+* [4.8 Step 8. Add code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#48-step-8-add-code)
+* [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#49-step-9-run-the-code)
 
 ---
 
