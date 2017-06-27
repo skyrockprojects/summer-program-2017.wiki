@@ -55,5 +55,13 @@ a.	Choose sensors for input and output.
 b.	Understand the sensors’ pins? Which are inputs and which are outputs? Which pin is positive or negative?    
 c.	Let’s start with a **push button**:    
 
----
+#### 4.1 Step 1. Prepare the Arduino and board    
+#### 4.2 Step 2. Place the button    
+#### 4.3 Step 3. Link voltage 5V to “+”    
+#### 4.4 Step 4. Link ground to “-”    
+#### 4.5 Step 5. Link voltage to push button    
+#### 4.6 Step 6. Place **Resistor**    
+#### 4.7 Step 7. Link push button to digital pin2     
+#### 4.8 Step 8. Add code     
+#### 4.9 Step 9. Run the code     
  
