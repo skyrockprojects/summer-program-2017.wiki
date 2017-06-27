@@ -20,7 +20,7 @@
 * [4.8 Step 8. Add code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#48-step-8-add-code)
 * [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#49-step-9-run-the-code)    
 
-[5. Extended reading]()
+[5. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)
 
 ---
 
@@ -80,8 +80,9 @@ And because of push button’s character so that the whole row 6 is 5V.
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%205.png)
 #### 4.6 Step 6. Place **Resistor**    
 We need to be aware that there can be variance in electronic signals and “noise” that interfere with and within electronic circuits. This can cause unwanted and even dangerous changes in the electronic signal. To control this we’ll add **resistors** to reduce current flow, divide voltages, and more.    
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/flow_thru_res-complete.gif)    
 In this case, we place the resistor in order to reduce noise at the push button’s negative pin.     
-![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%206.png)
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%206.png)    
 
 #### 4.7 Step 7. Link push button to digital pin2     
 To receive current when button pressed.    
@@ -110,7 +111,7 @@ void loop() {
 ```
 #### 4.9 Step 9. Run the code   
   
-### 5. Extended reading
+### 5. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
-[How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)
+[How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
 [Resistors](https://learn.sparkfun.com/tutorials/resistors)
