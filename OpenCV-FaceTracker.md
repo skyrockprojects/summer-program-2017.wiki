@@ -128,6 +128,7 @@ This is the basic code for getting camera frame byt frame to crab image and dete
 As you can see, we import cv2, sys, time library first, then define and init objects. 
 
 
+......
 
 ### Send or receive your data <-> other softwares or devices
 
