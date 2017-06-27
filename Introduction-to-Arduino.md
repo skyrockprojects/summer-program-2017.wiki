@@ -2,7 +2,7 @@
 
 ### Table of contents:
 
-[1. Introduce](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#1-introduce)
+[1. Introduction](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#1-introduce)
 
 [2. Safety Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#2-safety-principles)
 
@@ -18,7 +18,9 @@
 * [4.6 Step 6. Place **Resistor**](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#46-step-6-place-resistor)
 * [4.7 Step 7. Link push button to digital pin2](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#47-step-7-link-push-button-to-digital-pin2)
 * [4.8 Step 8. Add code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#48-step-8-add-code)
-* [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#49-step-9-run-the-code)
+* [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#49-step-9-run-the-code)    
+
+[5. Extended reading]()
 
 ---
 
@@ -28,7 +30,7 @@ This is a system with a potentiometer as input and a LED as output.
 Turn the potentiometer and the LED will get lighter or darker.
 
 
-#### Explain 
+#### Explanation 
 
  * Every sensor needs to receive a live **electronic signal** (e.g. **voltage and current**) to turn on and to be **grounded** to make it a stable circuit. In the above diagram, the electronic signal enters **in** (a6) with “+”, and is grounded (a8) **out** with “-”.   
  * When you turn the potentiometer, the Arduino receives an electrical signal back from the potentiometer’s output pin (g7) it which is converted to a value between 0-1023.   
@@ -55,7 +57,8 @@ Turn the potentiometer and the LED will get lighter or darker.
 ### 4. Step-by-Step Explanation & Building of New Model
  * Choose sensors for input and output.    
  * Understand the sensors’ pins? Which are inputs and which are outputs? Which pin is positive or negative?    
- * Let’s start with a **push button**:    
+
+#### Let’s start with a **push button**:    
 
 #### 4.1 Step 1. Prepare the Arduino and board   
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%201.png)    
@@ -107,4 +110,7 @@ void loop() {
 ```
 #### 4.9 Step 9. Run the code   
   
- 
+### 5. Extended reading
+[What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
+[How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)
+[Resistors](https://learn.sparkfun.com/tutorials/resistors)
