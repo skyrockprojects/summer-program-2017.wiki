@@ -1,18 +1,22 @@
 ### Table of contents:
 
-[1. Introduce](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#1-what-is-blockly)
+[1. Introduce](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#1-introduce)
 
-[2. Creating our first program in Blockly](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#2-creating-our-first-program-in-blockly)
+[2. Safety Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#2-safety-principles)
 
-[3. Improving upon our program](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#3-improving-upon-our-program)
+[3. Circuitry Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#3-circuitry-principles)
 
-[4. Using loops in a different way](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#4-using-loops-in-a-different-way)
+[4. Step-by-Step Explanation & Building of New Model](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#4-step-by-step-explanation--building-of-new-model)
 
-[5. Conditionals](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#5-conditionals)
-
-* [5.1 Conditionals: Advanced Problem](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#51-conditionals-advanced-problem)
-* [5.2 Conditionals: Checking for more than one conditions](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#52-conditionals-checking-for-more-than-one-conditions)
-* [5.3 Conditionals: else](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#53-conditionals-else)
+* [4.1 Step 1. Prepare the Arduino and board]()
+* [4.2 Step 2. Place the button]()
+* [4.3 Step 3. Link voltage 5V to “+”]()
+* [4.4 Step 4. Link ground to “-”]()
+* [4.5 Step 5. Link voltage to push button]()
+* [4.6 Step 6. Place **Resistor**]()
+* [4.7 Step 7. Link push button to digital pin2]()
+* [4.8 Step 8. Add code]()
+* [4.9 Step 9. Run the code]()
 
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/01.%20System_Potentiometer_LED.png)
 ### 1. Introduce
