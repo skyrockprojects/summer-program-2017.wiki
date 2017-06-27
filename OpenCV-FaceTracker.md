@@ -124,8 +124,48 @@ video_capture.release()
 cv2.destroyAllWindows()
 ```
 
-This is the basic code for getting camera frame byt frame to crab image and detect face by cascade.  
-As you can see, we import cv2, sys, time library first, then define and init objects. 
+import cv2  library for using cv2 functions, 
+and to capture a video, you need to create a VideoCapture object. Its argument can be either the device index or the name of a video file. Device index is just the number to specify which camera. Normally one camera will be connected (as in my case). So I simply pass 0 (or -1). You can select the second camera by passing 1 and so on. After that, you can capture frame-by-frame. But at the end, **don't forget to release the capture. **
+
+ret --- haven't found good description yet...
+
+reference of cv2 [cascadeclassifier](http://docs.opencv.org/2.4/modules/objdetect/doc/cascade_classification.html?highlight=cascadeclassifier) class
+
+
+**Draw a rectangle on face**
+
+```python
+# Draw a rectangle around the faces
+    for (x, y, w, h) in faces:
+        cv2.rectangle(frame, (x, y), (x+w, y+h), (0, 255, 0), 2)
+        
+        # Get the center of the face
+        face_center_x = x + w/2
+        face_center_y = y + h/2
+        #print(face_center_x, face_center_y)
+
+        FRAME_W = video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_WIDTH)
+        FRAME_H = video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_HEIGHT)
+
+        # Correct relative to center of image
+        turn_x  = float(face_center_x - (FRAME_W/2))
+        turn_y  = float(face_center_y - (FRAME_H/2))
+
+        #print(turn_x, turn_y)
+
+        # Convert to percentage offset
+        turn_x  /= float(FRAME_W/2)
+        turn_y  /= float(FRAME_H/2) 
+        
+        #print(turn_x, turn_y)
+
+        final_x = remap(face_center_x, 0, video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_WIDTH), -1.0, 1.0 )
+        final_y = remap(face_center_y, 0, video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_HEIGHT), -1.0, 1.0 )
+        print ("x: %.2f y:%.2f" % (turn_x, turn_y)) 
+```
+
+
+
 
 
 ......
