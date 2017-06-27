@@ -1,0 +1,1 @@
+[Short Brief about Computer Vision & OpenCV](https://github.com/skyrockprojects/summer-program-2017/wiki/OpenCV-FaceTracker#short-brief-about-computer-vision--opencv)
