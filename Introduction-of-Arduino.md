@@ -24,9 +24,23 @@ c.	We need to be sure that every sensor’s and component’s positive pin and n
 d.  	[Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
 
 ### Step-by-Step Explanation & Building of New Model
-a.	Choose sensors for input and output.
-b.	Understand the sensors’ pins? Which are inputs and which are outputs? Which pin is positive or negative?
-c.	Let’s start with a **push button**:
+a.	Choose sensors for input and output.    
+b.	Understand the sensors’ pins? Which are inputs and which are outputs? Which pin is positive or negative?    
+c.	Let’s start with a **push button**:    
+
+| Steps   | Picture       | Detail  |
+| --------|:-------------:| -------------
+| Step1 | ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%201.png)|Prepare the Arduino and board.|
+| Step2 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%202_0.png)|So it's best to use when placed in the middle over the DIP.|
+| Step3 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%203.png)|Link voltage 5V to “+”.Then the left side column “+” will be 5V. 3.3V is fine, but normally we use 5V.|
+| Step4 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%204.png)|Link ground to “-” Then left side column “-” will be grounded.|
+| Step5 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%205.png)|Link voltage to push button.And because of push button’s character so that the whole row 6 is 5V.|
+| Step6 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%206.png)|Place **Resistor** |
+| Step7 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%207.png)|Link push button to digital pin2 to receive current when button pressed.|
+| Step8 |![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208.png)|Add code|
+| Step9 | are neat      |Running the code|
+
+
 
 
 
