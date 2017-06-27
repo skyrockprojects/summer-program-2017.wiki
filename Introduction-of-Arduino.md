@@ -1,3 +1,5 @@
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/System_Potentiometer_LED.jpeg)     
+
 ### Table of contents:
 
 [1. Introduce](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-of-Arduino#1-introduce)
