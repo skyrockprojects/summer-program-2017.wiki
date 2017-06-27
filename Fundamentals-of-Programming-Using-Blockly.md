@@ -1,3 +1,22 @@
+### Table of contents:
+
+[1. What is Blockly](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#1-what-is-blockly)
+
+[2. Creating our first program in Blockly](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#2-creating-our-first-program-in-blockly)
+
+[3. Improving upon our program](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#3-improving-upon-our-program)
+
+[4. Using loops in a different way](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#4-using-loops-in-a-different-way)
+
+[5. Conditionals](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#5-conditionals)
+
+* [5.1 Conditionals: Advanced Problem](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#51-conditionals-advanced-problem)
+* [5.2 Conditionals: Checking for more than one conditions](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#52-conditionals-checking-for-more-than-one-conditions)
+* [5.3 Conditionals: else](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#53-conditionals-else)
+
+
+---
+
 ### 1. What is Blockly
 Blockly is a platform created by Google that allows users to create a program without actually typing out the entire thing. It's a great way to learn fundamentals of programming without getting bogged down by details like syntax or executing files.
 
