@@ -100,8 +100,32 @@ Bootloader for MCUs(microcontroller unit) is just like operating system for your
 **IDE(Integrated Development Environment)**
 An integrated development environment (IDE) is a software application that provides comprehensive facilities to computer programmers for software development. An IDE normally consists of a source code editor, build automation tools and a debugger.
 
+Arduino IDE [download](https://www.arduino.cc/en/Main/Software)
+
 Okay, Let's start!
 
 ### Configuring Arduino Uno as a ISP
+
+To program the ATtiny85 we need to first set Arduino Uno in ISP mode. Connect your Arduino Uno to the PC. Open Arduino IDE and open the ArduinoISP example file (File -> Examples -> ArduinoISP) and upload it.
+
+### Adding ATtiny85 Support to Arduino IDE
+
+By default Arduino IDE doesn't support ATtiny85 so we should add ATtiny boards to Arduino IDE. Open File -> Preferences and in the Additional Boards Manager URLs give this url https://raw.githubusercontent.com/damellis/attiny/ide-1.6.x-boards-manager/package_damellis_attiny_index.json.
+
+![](https://hackster.imgix.net/uploads/image/file/50822/2015-06-15%2022_27_58-Edit%20project%20-%20Hackster.io.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+After this is done open Tools -> Board -> Board Manager
+
+![](https://hackster.imgix.net/uploads/image/file/50918/2015-06-15%2022_30_32-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+After opening Board Manager scroll down the list where it says "attiny by Davis A. Mellis". Click on that and install it.
+
+![](https://hackster.imgix.net/uploads/image/file/50919/2015-06-15%2022_31_02-Boards%20Manager.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+After installing now you would be able to see a new entry in the Board menu
+
+![](https://hackster.imgix.net/uploads/image/file/50920/2015-06-15%2022_31_41-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+
 
 
