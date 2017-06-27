@@ -84,6 +84,27 @@ In this case, we place the resistor in order to reduce noise at the push buttonâ
 To receive current when button pressed.    
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%207.png)
 #### 4.8 Step 8. Add code     
-#### 4.9 Step 9. Run the code     
+```processing
+int sensorValue;    
+int brightness;     
+int sensorPin = A0;     
+int LED = 3;     
+
+void setup() {    
+  pinMode(sensorPin, INPUT);    
+  pinMode(LED, OUTPUT);    
+  Serial.begin(9600);    
+}    
+    
+void loop() {    
+  sensorValue = analogRead(sensorPin);    
+  brightness = sensorValue / 4;    
+  Serial.println(brightness);    
+  analogWrite(LED, brightness);    
+  delay(100);    
+    
+}    
+```
+#### 4.9 Step 9. Run the code   
+  
  
-![](https://github.com/skyrockprojec
