@@ -129,8 +129,9 @@ and to capture a video, you need to create a VideoCapture object. Its argument c
 
 ret --- haven't found good description yet...
 
-reference of cv2 [cascadeclassifier](http://docs.opencv.org/2.4/modules/objdetect/doc/cascade_classification.html?highlight=cascadeclassifier) class
-
+**_reference_**
+cv2 [cascadeclassifier](http://docs.opencv.org/2.4/modules/objdetect/doc/cascade_classification.html?highlight=cascadeclassifier) class
+cv2 [cvtColor](http://docs.opencv.org/2.4/modules/imgproc/doc/miscellaneous_transformations.html?highlight=cvtcolor#cv2.cvtColor)
 
 **Draw a rectangle on face**
 
@@ -158,11 +159,12 @@ reference of cv2 [cascadeclassifier](http://docs.opencv.org/2.4/modules/objdetec
         turn_y  /= float(FRAME_H/2) 
         
         #print(turn_x, turn_y)
-
-        final_x = remap(face_center_x, 0, video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_WIDTH), -1.0, 1.0 )
-        final_y = remap(face_center_y, 0, video_capture.get(cv2.cv.CV_CAP_PROP_FRAME_HEIGHT), -1.0, 1.0 )
         print ("x: %.2f y:%.2f" % (turn_x, turn_y)) 
 ```
+
+In this case, we use cv2.rectangle function to draw. In computer graphic programming, we have several type of way to sort x & y coordination. Let's talk about it a bit!
+
+
 
 
 
