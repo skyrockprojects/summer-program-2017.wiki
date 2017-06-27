@@ -1,3 +1,7 @@
+![](https://kristinlee0.files.wordpress.com/2015/02/screen-shot-2015-02-25-at-5-58-51-pm.png)
+
+---
+
 ### Table of contents:
 
 [1. What is Blockly](https://github.com/skyrockprojects/summer-program-2017/wiki/Fundamentals-of-Programming-Using-Blockly#1-what-is-blockly)
