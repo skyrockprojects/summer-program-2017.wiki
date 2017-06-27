@@ -224,7 +224,7 @@ Then we are good to go to next step ---> use new x, y coordination to control se
 
 
 
-......
+...... to be continued.
 
 ### Send or receive your data <-> other softwares or devices
 
@@ -232,7 +232,15 @@ Then we are good to go to next step ---> use new x, y coordination to control se
   
 Max/Msp code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/maxmsp_demo/osc%26serialport.maxpat)
 
-Description:
+OSC (Open Sound Control), ArtNet, DMX, MIDI and few other protocols are often used and applied in many multimedia/ interactive/performance/art projects. @Skyrockprojects we are going to play with OSC first, which has wide range of data types and capacity. 
+
+In this demo code, we simply use **udpreceive** object to get x and y value from our previous python OpenCV script. 
+
+![](https://raw.githubusercontent.com/skyrockprojects/summer-program-2017/master/Face2Face/maxmsp_demo/Screen%20Shot%202017-06-27%20at%2017.14.15.png)
+
+
+
+
 
 **Wifi ESP 8266 module**
 
