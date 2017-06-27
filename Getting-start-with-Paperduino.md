@@ -126,6 +126,41 @@ After installing now you would be able to see a new entry in the Board menu
 
 ![](https://hackster.imgix.net/uploads/image/file/50920/2015-06-15%2022_31_41-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
 
+### Connecting ATtiny85 with Arduino Uno
+
+Now with all the above things ready we will start programming the attiny85. Connect the arduino uno to attiny85 using breadboard as below.
+
+Arduino Uno – ATtiny85
+
+    * 5V – Vcc
+    * Gnd – Gnd
+    * Pin 13 – Pin 2
+    * Pin 12 – Pin 1
+    * Pin 11 – Pin 0
+    * Pin 10 – Reset
+
+
+**Add a 10uF capacitor between RESET and GND in arduino. This is to avoid arduino from being auto reset when we upload the program to attiny85. If you are using a electrolytic capacitor make sure the anode goes in GND of uno.**
+
+### Burn & upload to ATtiny85
+
+Now back to Arduino IDE. Select ATtiny under Tools -> Board. Then select ATtiny85 under Tools -> Processor. And select 8 MHz (internal) under Tools -> Clock.
+
+![](https://hackster.imgix.net/uploads/image/file/50922/2015-06-15%2022_32_13-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+![](https://hackster.imgix.net/uploads/image/file/50937/2015-06-16%2018_47_06-Blink%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+Then make sure Arduino as ISP is selected under Tools -> Programmer
+
+![](https://hackster.imgix.net/uploads/image/file/50923/2015-06-15%2022_32_57-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+By default the ATtiny85 runs at 1MHz. To make it to run at 8MHz select Tools -> Burn Bootloader. 
+
+![](https://hackster.imgix.net/uploads/image/file/50936/2015-06-16%2018_16_33-ArduinoISP%20_%20Arduino%201.6.4.png?auto=compress%2Cformat&w=680&h=510&fit=max)
+
+## Now we can start to play and make something to talk!
+
+[Introduction to Arduino](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino)
 
 
 
