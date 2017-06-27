@@ -70,10 +70,10 @@ Turn the potentiometer and the LED will get lighter or darker.
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%202_2.png) | Because the push button’s design works as picture, it's best to place in the middle over the DIP.
 
 #### 4.3 Step 3. Link voltage 5V to “+”   
-Then the left side column “+” will be 5V. 3.3V is fine, but normally we use 5V.     
+Then the left side column “+” will be 5V. 3.3V is fine, but normally we use 5V.       
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%203.png)    
 #### 4.4 Step 4. Link ground to “-”    
-Then left side column “-” will be grounded.    
+Then left side column “-” will be grounded.      
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%204.png)
 #### 4.5 Step 5. Link voltage to push button    
 And because of push button’s character so that the whole row 6 is 5V.    
