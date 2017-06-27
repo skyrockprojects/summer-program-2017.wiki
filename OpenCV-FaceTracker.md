@@ -185,6 +185,10 @@ Pixels drawn on the computer screen are mapped to an array of contiguous memory 
 
 ### Simple math to help us to do re-correction: 
 
+
+***
+
+
 **Get the center of the face**
 
 _new_x  = old_x + width/2_
@@ -203,6 +207,10 @@ _new_y  = old_y - (FRAME_Height/2)_
 _percent_x  /= FRAME_W/2_
 
 _percent_y  /= FRAME_H/2_
+
+
+
+***
 
 
 Then we are good to go to next step ---> use new x, y coordination to control servo motors with PAN & TILT fashion. 
