@@ -246,6 +246,13 @@ Description:
 
 Coming soon.
 
+**Socket IO via internet**
+
+Description:
+
+Coming soon.
+
+
 ## Tilt & Pan Camera OpenCV by OpenMV
 
 [OpenMV](https://github.com/openmv/openmv)
