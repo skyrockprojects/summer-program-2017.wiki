@@ -88,6 +88,9 @@ In this case, we place the resistor in order to reduce noise at the push buttonâ
 To receive current when button pressed.    
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%207.png)
 #### 4.8 Step 8. Add code     
+* [Download](https://www.arduino.cc/en/Main/Software) and install Arduino IDE (Chose one and "JUST DOWNLOAD")    
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_1.png)    
+* Copy and Paste the code:     
 ```processing
 int sensorValue;    
 int brightness;     
@@ -108,9 +111,13 @@ void loop() {
   delay(100);    
     
 }    
-```
+```         
+
 #### 4.9 Step 9. Run the code   
-  
+ * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_3.png)Upload and Run.    
+ * Save it.   
+ * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_4.png)Open serial monitor.  
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_2.png)
 ### 5. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
