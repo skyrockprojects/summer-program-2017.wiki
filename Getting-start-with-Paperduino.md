@@ -89,7 +89,19 @@ also other type of wires can be used             </td>
 
 
 ### [Burn the Bootloader](https://web.archive.org/web/20160101214950/http://www.paperduino.eu/doku.php?id=burning_bootloader)
+
 from internet archive website. 
 
+There are different ways to burn bootloader to your ATtiny, as the official paperduino website which makes a great demostration by ISP(insystem programmer) programmer & Raspberry Pi. But @Skyrockproject, we are going to use arduino UNO with arduino IDE to burn bootloader and upload our code to ATtiny. You may wonder what is bootloader, IDE... and why?
+
+**Bootloader** 
+Bootloader for MCUs(microcontroller unit) is just like operating system for your personal computer, Microcontrollers are usually programmed through a programmer unless you have a piece of firmware in your microcontroller that allows installing new firmware without the need of an external programmer. This is called a bootloader.
+
+**IDE(Integrated Development Environment)**
+An integrated development environment (IDE) is a software application that provides comprehensive facilities to computer programmers for software development. An IDE normally consists of a source code editor, build automation tools and a debugger.
+
+Okay, Let's start!
+
+### Configuring Arduino Uno as a ISP
 
 
