@@ -165,16 +165,23 @@ cv2 [cvtColor](http://docs.opencv.org/2.4/modules/imgproc/doc/miscellaneous_tran
 In this case, we use cv2.rectangle function to draw. In computer graphic programming, we have several type of way to sort x & y coordination. Let's talk about it a bit!
 
 **Pixels and Coordinates**
+
 A computer screen is the ultimate playground of graphics. So, to begin with, we must first understand the coordinate system, which is a scheme for identifying every point on the screen. Painting a graphic symbol on the computer screen starts with the minuscule element called pixel (picture element), so a symbol or an image is nothing but a pattern of pixels in art form. In a simple terms, a pixel is a coincidental point of intersecting reference lines of a coordinate system when the computer screen is imagined as a simple sheet of graph paper.
+
 
 1.The Cartesian coordinate system
 ![](http://www.developer.com/imagesvr_ce/2702/Graphics1.png)
+
 
 2. Default coordinate system of computer screen. Units measured in pixels
 ![](http://www.developer.com/imagesvr_ce/989/Graphics2.png)
 
 
+**Display Intricacies**
 
+Pixels drawn on the computer screen are mapped to an array of contiguous memory locations that hold the color of each pixel. At the simplest level, there is one memory bit for each pixel. Because memory bits have only two states (0 or 1), a single bit plane can produce only two colors, black or white. A modern display system uses multiple-bit planes for a single color value. For example, a 24-bit plane is grouped into 8 bits of a 3-bit plane. Each group can produce 28=256 shades of a single color, say red. Therefore, if we combine green and blue as well, we get a combination of (28)3=224=16,777,216 possible colors. Another display intricacy is the refresh rate of a computer screen. The refresh rate is the screen repaint job per time frame. For a continuous, flicker-less display, the minimum refresh rate required is 24 frames/second; in other words, the display should be repainted at least 24 times in a second to create an illusion of continuous image. 24 is the standard, magic number, to cheat our optic nerves into believing something is on always while in actuality it is continuously on and off. For example, if a light tied to a string is rotated very fast, you will create an optical illusion of a circle.
+
+![](http://www.kdnuggets.com/wp-content/uploads/vision-grey-square.jpg)
 
 
 
