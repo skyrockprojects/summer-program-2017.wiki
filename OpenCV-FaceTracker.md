@@ -164,6 +164,16 @@ cv2 [cvtColor](http://docs.opencv.org/2.4/modules/imgproc/doc/miscellaneous_tran
 
 In this case, we use cv2.rectangle function to draw. In computer graphic programming, we have several type of way to sort x & y coordination. Let's talk about it a bit!
 
+**Pixels and Coordinates**
+A computer screen is the ultimate playground of graphics. So, to begin with, we must first understand the coordinate system, which is a scheme for identifying every point on the screen. Painting a graphic symbol on the computer screen starts with the minuscule element called pixel (picture element), so a symbol or an image is nothing but a pattern of pixels in art form. In a simple terms, a pixel is a coincidental point of intersecting reference lines of a coordinate system when the computer screen is imagined as a simple sheet of graph paper.
+
+1.The Cartesian coordinate system
+![](http://www.developer.com/imagesvr_ce/2702/Graphics1.png)
+
+2. Default coordinate system of computer screen. Units measured in pixels
+![](http://www.developer.com/imagesvr_ce/989/Graphics2.png)
+
+
 
 
 
