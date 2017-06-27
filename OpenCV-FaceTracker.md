@@ -88,7 +88,9 @@ python code : [here](https://github.com/skyrockprojects/summer-program-2017/blob
 arduino code : [here](https://github.com/skyrockprojects/summer-program-2017/blob/master/Face2Face/f2f.ino)
 
 Description:
-'''python
+
+
+```python
 import cv2, sys, time
 
 cascPath = "haarcascade_frontalface_default.xml"
@@ -109,7 +111,7 @@ while True:
         flags=cv2.cv.CV_HAAR_SCALE_IMAGE
     )
 
-# Display the resulting frame
+    # Display the resulting frame
     cv2.imshow('Video', frame)
 
     if cv2.waitKey(1) & 0xFF == ord('q'):
@@ -118,7 +120,8 @@ while True:
 # When everything is done, release the capture
 video_capture.release()
 cv2.destroyAllWindows()
-'''
+```
+
 
 
 coming soon
