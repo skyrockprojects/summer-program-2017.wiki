@@ -89,10 +89,12 @@ arduino code : [here](https://github.com/skyrockprojects/summer-program-2017/blo
 
 Description:
 
-
 ```python
+
+#import library
 import cv2, sys, time
 
+#init & define 
 cascPath = "haarcascade_frontalface_default.xml"
 faceCascade = cv2.CascadeClassifier(cascPath)
 video_capture = cv2.VideoCapture(0)
@@ -124,7 +126,7 @@ cv2.destroyAllWindows()
 
 
 
-coming soon
+
 
 ### Send or receive your data <-> other softwares or devices
 
