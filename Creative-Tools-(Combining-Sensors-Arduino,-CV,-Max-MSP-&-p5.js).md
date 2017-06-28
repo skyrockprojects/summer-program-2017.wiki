@@ -1,7 +1,5 @@
 ![](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/assets/max0.png)
 
-## Intro to Creative Tools (Combining Sensors/Arduino, CV, Max MSP & p5.js)
-
 <b>Table of Contents</b>
 
 1. Overview of Creative Tools
@@ -16,7 +14,9 @@ We will generally be modifying examples from our workshop instructors, or helpin
 
 Resources for learning these programs inside and out will be posted at the bottom of this document for you to follow up on. <b>SOME ADVICE: Use the help files for objects - they are often extremely HELPful. The tutorials that come with Max are also very good, but it's best to search for tutorials with an idea in mind (e.g. I want to make a cool reverb.. I want to make glitchy visuals.. etc.).</b> Otherwise the tutorials are endless.. trust me!
 
-Here we will focus on Max MSP and p5.js, and we'll begin with Max as we already learned a bit about p5.js during the JavaScript Intro. Max is a pretty powerful visual programming language, meaning we can create, connect and pass data through visual objects. It is excellent for sound, visuals and controlling things. In a Max MSP program, called a "patch", each object represents a bunch of code which can do different things to the data we give it, all depending on what "instructions" and parameters we give the object. Anyways, let's dive in.. go to the this link, download the entire folder and follow the instructions in the pdf file: https://github.com/skyrockprojects/intro-music-tech-programming/tree/master/01-intro-max-additive-synthesis
+### Getting Started with Max MSP
+
+Max is a pretty powerful visual programming language, meaning we can create, connect and pass data through visual objects. It is excellent for sound, visuals and controlling things. In a Max MSP program - called a "patch" - each object represents a bunch of code which can do different things to the data we give it, all depending on what "instructions" and parameters we give the object. So let's dive in.. download or copy and past [this patch](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/01-intro-max-additive-synthesis/00-additive_synthesis_ex0.maxpat) into a new Max MSP patcher
 
 Now that you've worked through some basic programs and got some nice sounds out of them, it's time to look at some ways we can use this program with physical computing. Let's take out the basic ultrasonic sensors circuit we built in the Intro to Arduino & Paperduino: https://github.com/skyrockprojects/summer-program-2017/tree/master/paperduino
 
