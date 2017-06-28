@@ -115,8 +115,8 @@ void loop() {
 
 #### 4.9 Step 9. Run the code   
  * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_3.png)Upload and Run.    
- * Save it.   
- * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_4.png)Open serial monitor.  
+ * Save it. Otherwise, it wouldn't works.    
+ * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_4.png)Open serial monitor to read the data.    
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_2.png)
 ### 5. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
