@@ -1,3 +1,5 @@
+![](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/assets/max0.png)
+
 <b>Table of Contents</b>
 
 1. Overview of Creative Tools
