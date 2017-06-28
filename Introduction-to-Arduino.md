@@ -4,7 +4,8 @@
 
 [1. Introduction](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#1-introduce)    
  * [1.1 Explanation]()    
- * [1.2 What is Arduino?]()    
+ * [1.2 What is Arduino?]()     
+
 [2. Safety Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#2-safety-principles)
 
 [3. Circuitry Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#3-circuitry-principles)
@@ -54,7 +55,9 @@ Turn the potentiometer and the LED will get lighter or darker.
  * A **row** shares the same current, like (a6) to (e6), but the DIP (the ‘bridge’ in the middle) makes it so the two halves do not share the same current. Thus, (f6) of our potentiometer does not receive the voltage of (a6).    
  * “+” and “-” columns share the same voltages, and these can be connected to **rows** by jumper cables so that the rows then receive current (see “a”).    
  * We need to be sure that every sensor’s and component’s positive pin and negative pin receives the correct voltage and current. Or some of them might not work, and even if they do work, they may burn out.    
- * [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)
+ * [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)    
+ * Breadboard's diagram:    
+![](http://douglaslee.com/wp-content/uploads/2014/07/Breadboard-diagram-labeled.jpg)
 
 ---
  
