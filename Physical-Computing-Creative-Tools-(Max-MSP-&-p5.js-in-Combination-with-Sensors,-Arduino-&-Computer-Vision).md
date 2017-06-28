@@ -7,7 +7,7 @@
 3. Max MSP, Arduino & Ultrasonic Sensors
 4. p5.js & Computer Vision
  
-### Overview of Creative Tools
+### Overview of Physical Computing Creative Tools
 
 Welcome to the summer-program-2017 for Creative Tools!
 
@@ -15,7 +15,7 @@ We will generally be modifying examples from our workshop instructors, or helpin
 
 Resources for learning these programs inside and out will be posted at the bottom of this document for you to follow up on. <b>SOME ADVICE: Use the help files for objects - they are often extremely HELPful. The tutorials that come with Max are also very good, but it's best to search for tutorials with an idea in mind (e.g. I want to make a cool reverb.. I want to make glitchy visuals.. etc.).</b> Otherwise the tutorials are endless.. trust me!
 
-### Getting Started with Max MSP
+### [Getting Started with Max MSP](https://github.com/skyrockprojects/summer-program-2017/wiki/Creative-Tools-(Combining-Sensors,-Arduino,-CV,-Max-MSP-&-p5.js)#getting-started-with-max-msp)
 
 Max is a pretty powerful visual programming language, meaning we can create, connect and pass data through visual objects. It is excellent for sound, visuals and controlling things. In a Max MSP program - called a "patch" - each object represents a bunch of code which can do different things to the data we give it, all depending on what "instructions" and parameters we give the object. So let's dive in.. download or copy and past [this patch](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/01-intro-max-additive-synthesis/00-additive_synthesis_ex0.maxpat) into a new Max MSP patcher.
 
