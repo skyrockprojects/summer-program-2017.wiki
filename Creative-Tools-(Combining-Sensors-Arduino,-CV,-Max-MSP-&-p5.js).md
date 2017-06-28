@@ -7,6 +7,7 @@
 3. Max MSP, Arduino & Ultrasonic Sensors
 4. p5.js & Computer Vision
  
+### Overview of Creative Tools
 
 Welcome to the summer-program-2017 for Creative Tools!
 
@@ -32,7 +33,7 @@ The first thing we'll do is simply see if the patch works. Click the "speaker" t
 
 And what do we hear? Nothing.. why? Two reasons: One, we can only hear sound from around 20hz to 20000hz (and best below 4000hz). Two, we can't hear anything if there is no amplitude. Go to the [cycle~] object and change the number box above it to any number between 110 and 4000. Now go to the [*~] object and slowly increase its float number box from 0. to 1. (Note: don't go over 1 - it will cause "clipping" and sound bad as its too loud for the computer).
 
-*** Max MSP, Arduino & Ultrasonic Sensors
+### Max MSP, Arduino & Ultrasonic Sensors
 
 Great - so we have our first working Max MSP patch, a very basic synthesizer. Now it's time to look at some ways we can use this program with physical computing. Let's take out the basic ultrasonic sensors circuit we built in the [Intro to Arduino & Paperduino](https://github.com/skyrockprojects/intro-music-tech-programming/wiki/ArduinoUltraSonicsTheremin)
 
@@ -70,7 +71,7 @@ This should look similar to the setup of the other patches, until we look inside
 
 Yet, if we look below we see there are more effects, and while we can control them with our keyboards, we don't have enough sensors or hands by ourselves to control them simultaneously. Too bad? Not at all. Open the [mira_control] subpatch and you'll see large [slider] objects which also control the effects. Now open the Package Manager from the File tab. Go to Mira and click launch. Connect your phone or tablet to the same internet network as your computer and, on your phone or tablet, go to the http address Mira displays. You can now control these sliders from your phone - in fact anyone can, simultaneously!
 
-*** p5.js & Computer Vision
+### p5.js & Computer Vision
 
 So, we can see there's a lot of potential in the Max programming environment, but let's turn our attention to p5.js and another way of getting 'real world' information into our creative programs - "computer vision". Computer vision is how a computer "sees" an image or video by the data contained in pixels, and optical flow works by comparing the change in pixel values from each frame and the previous frame. For example, imagine we are going to take two pictures of a scene. In the first picture, a man walking is in the left side of the photo. In the second picture, he is further to the right side. For the computer, this means the pixel values of the man has moved from the left in the first picture to the right in the second picture. This is then computed as "optical flow" and the movement is from left to right. Let's try for ourselves.
 
