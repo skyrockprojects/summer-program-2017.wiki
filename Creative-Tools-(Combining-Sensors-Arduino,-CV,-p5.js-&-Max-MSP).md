@@ -1,3 +1,11 @@
+<b>Table of Contents</b>
+
+1. Overview of Creative Tools
+2. Getting Started with Max MSP
+3. Max MSP, Arduino & Ultrasonic Sensors
+4. p5.js & Computer Vision
+ 
+
 Welcome to the summer-program-2017 for Creative Tools!
 
 We will generally be modifying examples from our workshop instructors, or helping you realize your ideas, so <b>don't worry</b> if you don't understand everything that is happening in these programs! <b>Our goal is to focus on the specific parts of the programs that can do the things we want them to do, and understand those.</b> 
