@@ -2,9 +2,9 @@
 
 ### Table of contents:
 
-[1. Introduction](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#1-introduce)
-[1.1 Explanation]()    
-[1.2 What is Arduino?]()    
+[1. Introduction](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#1-introduce)    
+ * [1.1 Explanation]()    
+ * [1.2 What is Arduino?]()    
 [2. Safety Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#2-safety-principles)
 
 [3. Circuitry Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#3-circuitry-principles)
