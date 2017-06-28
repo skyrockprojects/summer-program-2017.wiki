@@ -56,7 +56,7 @@ Turn the potentiometer and the LED will get lighter or darker.
  * “+” and “-” columns share the same voltages, and these can be connected to **rows** by jumper cables so that the rows then receive current (see “a”).    
  * We need to be sure that every sensor’s and component’s positive pin and negative pin receives the correct voltage and current. Or some of them might not work, and even if they do work, they may burn out.    
  * [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)    
- * Breadboard's diagram:    
+ * [Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)'s diagram:    
 ![](http://douglaslee.com/wp-content/uploads/2014/07/Breadboard-diagram-labeled.jpg)
 
 ---
