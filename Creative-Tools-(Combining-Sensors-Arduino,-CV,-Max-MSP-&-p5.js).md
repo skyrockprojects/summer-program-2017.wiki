@@ -16,7 +16,17 @@ Resources for learning these programs inside and out will be posted at the botto
 
 ### Getting Started with Max MSP
 
-Max is a pretty powerful visual programming language, meaning we can create, connect and pass data through visual objects. It is excellent for sound, visuals and controlling things. In a Max MSP program - called a "patch" - each object represents a bunch of code which can do different things to the data we give it, all depending on what "instructions" and parameters we give the object. So let's dive in.. download or copy and past [this patch](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/01-intro-max-additive-synthesis/00-additive_synthesis_ex0.maxpat) into a new Max MSP patcher
+Max is a pretty powerful visual programming language, meaning we can create, connect and pass data through visual objects. It is excellent for sound, visuals and controlling things. In a Max MSP program - called a "patch" - each object represents a bunch of code which can do different things to the data we give it, all depending on what "instructions" and parameters we give the object. So let's dive in.. download or copy and past [this patch](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/01-intro-max-additive-synthesis/00-additive_synthesis_ex0.maxpat) into a new Max MSP patcher.
+
+Here are some essential commands
+> __ press "n" for a new object (type the name into the box)__
+> __ press "m" for a new message (to send messages to objects)__
+> __ press "c" for a new comment (so other people can understand your patch)__
+> __ press "i" for a new integer box__
+> __ press "f" for a new float (decimal number) box__
+> __ press alt-click (or ctrl-click & select from menu) for an object's help file (VERY USEFUL!)__
+> __ hover cursor over right edge of object to access lists of messages and attributes (ALSO VERY USEFUL!)__
+> __ select object and press cmnd-i for its inspector (USEFUL)__
 
 Now that you've worked through some basic programs and got some nice sounds out of them, it's time to look at some ways we can use this program with physical computing. Let's take out the basic ultrasonic sensors circuit we built in the Intro to Arduino & Paperduino: https://github.com/skyrockprojects/summer-program-2017/tree/master/paperduino
 
