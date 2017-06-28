@@ -75,8 +75,8 @@ Odd humor but very intelligent tutorials: https://www.youtube.com/playlist?list=
 <b>p5.js Resources</b>: 
 Now, as for p5.js, you can review its principles and examples here: INSERT LINK
 
-Here's the official site materials - quite useful: https://p5js.org/reference/
-https://p5js.org/tutorials/
+Here's the official site materials - quite useful: https://p5js.org/reference/  
+https://p5js.org/tutorials/  
 https://p5js.org/examples/
 
 
