@@ -162,5 +162,5 @@ By default the ATtiny85 runs at 1MHz. To make it to run at 8MHz select Tools -> 
 
 [Introduction to Arduino](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino)
 
-
+[ArduinoUltraSonicsTheremin](https://github.com/skyrockprojects/intro-music-tech-programming/wiki/ArduinoUltraSonicsTheremin)
 
