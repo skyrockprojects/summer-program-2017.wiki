@@ -1,5 +1,7 @@
 ![](https://github.com/skyrockprojects/intro-music-tech-programming/blob/master/assets/max0.png)
 
+## Intro to Creative Tools (Combining Sensors/Arduino, CV, Max MSP & p5.js)
+
 <b>Table of Contents</b>
 
 1. Overview of Creative Tools
