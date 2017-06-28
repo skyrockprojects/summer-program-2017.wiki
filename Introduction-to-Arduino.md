@@ -3,7 +3,8 @@
 ### Table of contents:
 
 [1. Introduction](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#1-introduce)
-
+[1.1 Explanation]()    
+[1.2 What is Arduino?]()    
 [2. Safety Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#2-safety-principles)
 
 [3. Circuitry Principles](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#3-circuitry-principles)
@@ -30,13 +31,16 @@ This is a system with a potentiometer as input and a LED as output.
 Turn the potentiometer and the LED will get lighter or darker.
 
 
-#### Explanation 
+#### 1.1 Explanation
 
  * Every sensor needs to receive a live **electronic signal** (e.g. **voltage and current**) to turn on and to be **grounded** to make it a stable circuit. In the above diagram, the electronic signal enters **in** (a6) with “+”, and is grounded (a8) **out** with “-”.   
  * When you turn the potentiometer, the Arduino receives an electrical signal back from the potentiometer’s output pin (g7) it which is converted to a value between 0-1023.   
  * Once Arduino gets the value, our Arduino program code will digitally transmit the value to send electronic signals to the LED light which correspond with the value. When the value is converted back to analog electronic signal, we use digital pin 3 (PWM) to control the current to produce different lighting. (Note: PWM is for pulse width modulation – see the resources for further explanation).   
- * Before the current reaches the LED, it needs a resistance to limit the current (slow the flow of electrical charge). Otherwise it may overheat and burn out. This also applies to other output components.   
+ * Before the current reaches the LED, it needs a resistance to limit the current (slow the flow of electrical charge). Otherwise it may overheat and burn out. This also applies to other output components.    
 
+#### 1.2 What is Arduino?    
+    
+![](http://www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg)
 ---
  
 ### 2. Safety Principles
