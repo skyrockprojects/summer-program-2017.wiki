@@ -46,11 +46,11 @@ This should look similar to the setup of the other patches, until we look inside
 
 Yet, if we look below we see there are more effects, and while we can control them with our keyboards, we don't have enough sensors or hands by ourselves to control them simultaneously. Too bad? Not at all. Open the [mira_control] subpatch and you'll see large [slider] objects which also control the effects. Now open the Package Manager from the File tab. Go to Mira and click launch. Connect your phone or tablet to the same internet network as your computer and, on your phone or tablet, go to the http address Mira displays. You can now control these sliders from your phone - in fact anyone can, simultaneously!
 
-So, we can see there's a lot of potential in the Max programming environment, but let's turn our attention to p5.js. You may wonder why we should use a scripting language when it seems faster to use a program like Max or even something totally pre-built like Photoshop - it is a good question with many answers. One thing to consider though is that writing your own program allows us to be very specific in what we want and in our understanding of how a program really works. And yes, we can certainly use our sensor in p5.js as well.
+So, we can see there's a lot of potential in the Max programming environment, but let's turn our attention to p5.js and another way of getting 'real world' information into our creative programs - "computer vision". Computer vision is how a computer "sees" an image or video by the data contained in pixels, and optical flow works by comparing the change in pixel values from each frame and the previous frame. For example, imagine we are going to take two pictures of a scene. In the first picture, a man walking is in the left side of the photo. In the second picture, he is further to the right side. For the computer, this means the pixel values of the man has moved from the left in the first picture to the right in the second picture. This is then computed as "optical flow" and the movement is from left to right. Let's try for ourselves.
 
 To do this, we will need to setup a simple server in our terminal. Go here to follow instructions on downloading and setting up Node.js: https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-communication-with-node-js/
 
-Then go to your local download of this p5.js example: https://github.com/skyrockprojects/p5js-intro/tree/master/p5/OpticalFlowV3ElemDetect
+Then go to your local download of this p5.js example: 
 
 And change directory to the local directory in terminal: 
 
@@ -58,15 +58,9 @@ $ cd ../OpticalFlowV3ElemDetect
 
 Finally start a basic server:
 
-http-server -c-1 -p 8080
+$ http-server -c-1 -p 8080
 
-Then run this in the terminal: <font color="blue">http-server -c-1 -p 8080</font> and copy and paste the 1st "available on" address in your browser. In the program, our sensor can control trails and scale of the shapes - have a little fun and then see if you can find where in the program the sensor data values are being passed to.
-
-For our final example, we are going move away from our ultrasonic sensor (finally, you might say!) and look at another way of obtaining data for creativity: computer vision and optical flow.
-
-Computer vision is how a computer "sees" an image or video by the data contained in pixels, and optical flow works by comparing the change in pixel values from each frame and the previous frame. For example, imagine we are going to take two pictures of a scene. In the first picture, a man walking is in the left side of the photo. In the second picture, he is further to the right side. For the computer, this means the pixel values of the man has moved from the left in the first picture to the right in the second picture. This is then computed as "optical flow" and the movement is from left to right. Let's try for ourselves.
-
-Open the following file and run it on the server just like the last one: (INSERT LINK). Move your hand or whatever around - we can see lines being drawn for the direction of movement. Looks cool by itself, but this info can be used for even more later! 
+And copy and paste the 1st "available on" address in your browser. The program should immediately appear in our browsers. Move your hand or whatever around - we can see lines being drawn for the direction of movement. Looks cool by itself, but this info can be used for even more later! 
 
 Now for our final creative task, challenge or whatever you want to call it - we are going to hide the video and just keep the optical flow by commenting out this section <font color="blue">//img = image(cap, 0, 0, width, height);</font> Instead of having the optical flow data draw lines, let's have it make some other shapes or effects. Be sure you understand how the lines are actually being drawn, and go here to look at implementing some other options: https://p5js.org/reference/#group-Shape
 
