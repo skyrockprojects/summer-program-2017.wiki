@@ -154,7 +154,7 @@ Quoting from [ITP Physical Computing Site](https://itp.nyu.edu/physcomp/labs/lab
 Once you have the server running, follow the below steps:
 * Include ```p5.serialport.js``` file in your library and add a line in your ```index.html``` file to point to it
 * Add the following piece of code to read data from arduino:
-```
+```javascript
 var serial;   //use                         // variable to hold an instance of the serialport library
 var options = {baudrate: 9600};  //use    // set baudrate to 9600; must match Arduino baudrate
 var inData;
