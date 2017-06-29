@@ -131,3 +131,54 @@ void loop() {
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
 [Resistors](https://learn.sparkfun.com/tutorials/resistors)
+
+### 6. How to Connect Arduino to p5.js
+This section discusses how one can use Arduino with p5.js to create graphics which you can interact with. If you are not familiar with p5.js, please refer to [this link](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js).
+
+Quoting from [ITP Physical Computing Site](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/#Running_P5serialserver_in_commandline):
+> Running P5.serialserver in commandline
+
+> The P5.serialcontrol app runs P5.serialserver with a GUI wrapped around it. If you don’t want to use the p5.serialcontrol GUI, you can install p5.serialserver on the command line.  P5.serialserver uses the node.js programming environment to create the serial-to-webSocket server that allows you to connect your sketch to the serial port. If you’re interested in learning to write your own serial-to-webSocket server, you can see the Serial Communication with Node.js lab. In that lab, you’ll write your own serial-to-webSocket server.
+
+> You will need to install node.js on your computer to use p5.serialserver on the command line. Download the version for your operating system from nodejs.org and install it as you would any other application. Then open a command line interface (Terminal on OSX, Windows Powershell on Windows) and install P5.serialserver by typing the following:
+
+> sudo npm install -g p5.serialserver
+> The installer will ask for your password, because it’s installing serialserver globally, for all users. Windows users will not need sudo at the beginning of the command. Once the server is successfully installed, you can run it by typing
+
+> p5serial
+> You’ll see the following message:
+
+> p5.serialserver is running
+> You won’t see much else unless there’s a problem, but the program is running. To quit it, type control-C.
+
+Once you have the server running, follow the below steps:
+* Include ```p5.serialport.js``` file in your library and add a line in your ```index.html``` file to point to it
+* Add the following piece of code to read data from arduino:
+```
+var serial;   //use                         // variable to hold an instance of the serialport library
+var options = {baudrate: 9600};  //use    // set baudrate to 9600; must match Arduino baudrate
+var inData;
+
+function setup() {
+     createCanvas(400, 300);
+     serial = new p5.SerialPort(); //use
+     serial.on('data', serialEvent); //use
+     serial.on('error', serialError); //use
+
+     serial.open("/dev/cu.usbmodem1411");   serial.clear(); //use
+}
+
+function serialEvent() { // use
+  var inByte = serial.read();
+  inData = inByte;
+  console.log(inData);
+}
+
+function serialError(err) { //use
+  console.log('Something went wrong with the serial port.');
+  console.log(err);
+}
+```
+* Create a short program in Arduino SDK and write a few lines to the serial port.
+
+If everything goes well, you should see the content from Arduino being printed out to the console by p5.js.
