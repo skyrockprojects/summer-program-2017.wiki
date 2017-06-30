@@ -14,13 +14,13 @@
 
 ## Node js environment:
 
-     * Try to install the latest stable version of node.
+ Try the latest stable version of node.
     
-     * Try the latest stable version of npm
+ Try the latest stable version of npm
 
-     * Official troubleshooting page for node js [link ](https://github.com/npm/npm/wiki/Troubleshooting)
+ Official troubleshooting page for node js [link ](https://github.com/npm/npm/wiki/Troubleshooting)
 
-     For Windows OS user, we highly recommend to follow the instruction of installing Node js on windows.
+ For Windows OS user, we highly recommend to follow the instruction of installing Node js on windows.
 
 
      
