@@ -12,7 +12,7 @@
 * Open up the Arduino IDE, and go to ‘Tools -> Serial Port’, if you see the correct port (COM port for windows, /dev/cu.*** for Mac), that's good to go .
 
 
-### Node js environment:
+## Node js environment:
 
      * Try to install the latest stable version of node.
     
