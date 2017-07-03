@@ -24,7 +24,8 @@
 
 [5. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)
 
-[6. How to Connect Arduino to p5.js](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#6-how-to-connect-arduino-to-p5js)
+[6. How to Connect Arduino to p5.js](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#6-how-to-connect-arduino-to-p5js)    
+
 ---
 
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/01.%20System_Potentiometer_LED.png)
