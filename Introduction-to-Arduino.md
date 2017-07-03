@@ -132,7 +132,7 @@ void loop() {
 ### 5. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
-[Resistors](https://learn.sparkfun.com/tutorials/resistors)
+[Resistors](https://learn.sparkfun.com/tutorials/resistors)    
 [Add Ohms](https://www.youtube.com/user/AddOhms)    
 
 ### 6. How to Connect Arduino to p5.js
