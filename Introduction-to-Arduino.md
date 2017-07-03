@@ -133,6 +133,7 @@ void loop() {
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
 [Resistors](https://learn.sparkfun.com/tutorials/resistors)
+[Add Ohms](https://www.youtube.com/user/AddOhms)    
 
 ### 6. How to Connect Arduino to p5.js
 This section discusses how one can use Arduino with p5.js to create graphics which you can interact with. If you are not familiar with p5.js, please refer to [this link](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js).
