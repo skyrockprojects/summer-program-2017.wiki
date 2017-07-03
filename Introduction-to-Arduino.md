@@ -80,6 +80,7 @@ Turn the potentiometer and the LED will get lighter or darker.
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%202_1.png) | Button 
 ----- | ----- 
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%202_2.png) | Because the push button’s design works as picture, it's best to place in the middle over the DIP.    
+
 (picture Breadboard from http://ops.ieeebruins.org )    
 
 #### 4.3 Step 3. Link voltage 5V to “+”   
