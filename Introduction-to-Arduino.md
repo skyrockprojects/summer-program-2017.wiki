@@ -62,7 +62,7 @@ Turn the potentiometer and the LED will get lighter or darker.
  * [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)    
  * [Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)'s diagram:    
 ![](http://douglaslee.com/wp-content/uploads/2014/07/Breadboard-diagram-labeled.jpg)    
-picture Breadboard from http://douglaslee.com    
+(picture Breadboard from http://douglaslee.com )    
 
 ---
  
