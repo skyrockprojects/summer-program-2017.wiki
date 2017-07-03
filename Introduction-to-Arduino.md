@@ -44,7 +44,7 @@ Turn the potentiometer and the LED will get lighter or darker.
 #### 1.2 What is Arduino?    
     
 ![](http://www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg)    
-picture Arduino from http://www.jameco.com/    
+(picture Arduino from http://www.jameco.com/ )    
 
 ---
  
