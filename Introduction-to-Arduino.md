@@ -102,6 +102,9 @@ To receive current when button pressed.
 #### 4.8 Step 8. Add code     
 * [Download](https://www.arduino.cc/en/Main/Software) and install Arduino IDE (Chose one and "JUST DOWNLOAD")    
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/step%208_1.png)    
+
+(picture from http://arduino.com )     
+
 * Copy and Paste the code:     
 ```processing
 int sensorValue;    
