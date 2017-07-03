@@ -43,8 +43,9 @@ Turn the potentiometer and the LED will get lighter or darker.
 
 #### 1.2 What is Arduino?    
     
-![](http://www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg)
+![](http://www.jameco.com/Jameco/workshop/circuitnotes/CN-arduino-uno-fig1-enlarge.jpg)    
 picture Arduino from http://www.jameco.com/    
+
 ---
  
 ### 2. Safety Principles
@@ -60,7 +61,7 @@ picture Arduino from http://www.jameco.com/
  * We need to be sure that every sensor’s and component’s positive pin and negative pin receives the correct voltage and current. Or some of them might not work, and even if they do work, they may burn out.    
  * [Voltage, Current, Resistance, and Ohm's Law](https://learn.sparkfun.com/tutorials/voltage-current-resistance-and-ohms-law)    
  * [Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)'s diagram:    
-![](http://douglaslee.com/wp-content/uploads/2014/07/Breadboard-diagram-labeled.jpg)
+![](http://douglaslee.com/wp-content/uploads/2014/07/Breadboard-diagram-labeled.jpg)    
 picture Breadboard from http://douglaslee.com    
 
 ---
