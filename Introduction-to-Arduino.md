@@ -135,6 +135,7 @@ void loop() {
 #### 4.9 Step 9. Run the code   
  * Use USB to connect Arduino and computer.And then chose port to link it.    
 ![](http://www.adrianglasser.com/EnVisionWorkshop/images/topic06_tools_port.jpg)    
+(picture from http://www.adrianglasser.com )     
  * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_3.png)Upload and Run.    
  * Save it. Otherwise, it wouldn't works.    
  * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_4.png)Open serial monitor to read the data.    
