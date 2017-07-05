@@ -1,4 +1,4 @@
-![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/System_Potentiometer_LED.jpeg)     
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/%20Intro/Assets/System_Potentiometer_LED.jpeg)     
 
 ### Table of contents:
 
