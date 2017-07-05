@@ -28,7 +28,7 @@
 
 ---
 
-![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/01%20Intro/Assets/01.%20System_Potentiometer_LED.png)
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/01.%20System_Potentiometer_LED.png)
 ### 1. Introduction
 This is a system with a potentiometer as input and a LED as output.  
 Turn the potentiometer and the LED will get lighter or darker.
