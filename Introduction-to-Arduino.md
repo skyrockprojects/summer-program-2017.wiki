@@ -110,24 +110,25 @@ To receive current when button pressed.
 
 * Copy and Paste the code:     
 ```processing
-int sensorValue;    
-int brightness;     
-int sensorPin = A0;     
-int LED = 3;     
+int buttonPin = 2;
+int LED = 3;
 
-void setup() {    
-  pinMode(sensorPin, INPUT);    
-  pinMode(LED, OUTPUT);    
-  Serial.begin(9600);    
-}    
-    
-void loop() {    
-  sensorValue = analogRead(sensorPin);    
-  brightness = sensorValue / 4;    
-  Serial.println(brightness);    
-  analogWrite(LED, brightness);    
-  delay(100);    
-    
+void setup() {
+  pinMode(buttonPin, INPUT);
+  pinMode(LED, OUTPUT);
+  Serial.begin(9600);
+}
+
+void loop() {
+  if (digitalRead(buttonPin) == LOW) {
+    Serial.println("OFF");
+    digitalWrite(LED, LOW);
+  } 
+  else if (digitalRead(buttonPin) == HIGH) {
+    Serial.println("ON");
+    digitalWrite(LED, HIGH);    
+  }
+  delay(100);
 }    
 ```         
 
