@@ -2,7 +2,7 @@
 
 **Paperduino & Paperduino Tiny**
 
-_Paperduino Tiny_ include an ATtiny85 microcontroller and come with USB interface, and original paperduino not which means you need USB FTDI interface for it. 
+All you need USB FTDI interface for it. 
 
 @Skyrockprojects, we are going to build Paperduino Tiny version. 
 
