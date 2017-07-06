@@ -75,7 +75,24 @@ Yet, if we look below we see there are more effects, and while we can control th
 
 So, we can see there's a lot of potential in the Max programming environment, but let's turn our attention to p5.js and another way of getting 'real world' information into our creative programs - "computer vision". Computer vision is how a computer "sees" an image or video by the data contained in pixels, and optical flow works by comparing the change in pixel values from each frame and the previous frame. For example, imagine we are going to take two pictures of a scene. In the first picture, a man walking is in the left side of the photo. In the second picture, he is further to the right side. For the computer, this means the pixel values of the man has moved from the left in the first picture to the right in the second picture. This is then computed as "optical flow" and the movement is from left to right. Let's try for ourselves.
 
-To do this, we will need to setup a simple server in our terminal. Go here to follow instructions on downloading and [setting up Node.js](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-communication-with-node-js/)
+To do this, we will need to setup a simple server in our terminal. Follow these instructions on downloading and setting up node [credit: ITP NYU](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-communication-with-node-js/)
+
+Download the [node.js installer](https://nodejs.org/en/) and install it on your computer. Then open your command line terminal. On OSX, open the Terminal app, which can be found in the Applications/Utilities directory. On Windows, go to the start menu and type cmd then press enter to open a window to the command line.
+
+Image: OSX and Windows command line interfaces
+
+If you’ve never used a command line interface, check out this tutorial.  From here on out, you’ll see the command prompt indicated like this:
+
+$ 
+Any commands you need to type will follow the $ symbol. The actual command prompt will vary depending on your operating system. On Windows, it’s typically this: >. On most Unix and Linux systems, including OSX, it’s $.
+
+When you’ve installed node.js, type this command at the command prompt to get the version of node that you’re running:
+
+$ node -v
+If you installed it correctly, you’ll get a version number like 0.12.7. The node installer should also install the node package manager (npm). You can check that in the same way:
+
+$ npm -v
+Once node and npm are in place, you’re ready to create a new project.
 
 Then go to your local download of this p5.js example: 
 
