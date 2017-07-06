@@ -5,7 +5,7 @@
 1. Overview of Creative Tools
 2. [Getting Started with Max MSP](https://github.com/skyrockprojects/summer-program-2017/wiki/Creative-Tools-(Combining-Sensors,-Arduino,-CV,-Max-MSP-&-p5.js)#getting-started-with-max-msp)
 3. [Max MSP, Arduino & Ultrasonic Sensors](https://github.com/skyrockprojects/summer-program-2017/wiki/Physical-Computing-Creative-Tools-(Max-MSP-&-p5.js-in-Combination-with-Sensors,-Arduino-&-Computer-Vision)#max-msp-arduino--ultrasonic-sensors)
-4. [p5.js & Computer Vision](https://github.com/skyrockprojects/summer-program-2017/wiki/Creative-Tools-(Combining-Sensors,-Arduino,-CV,-Max-MSP-&-p5.js)#getting-started-with-max-msp)
+4. [p5.js & Computer Vision](https://github.com/skyrockprojects/summer-program-2017/wiki/Physical-Computing-Creative-Tools-(Max-MSP-&-p5.js-in-Combination-with-Sensors,-Arduino-&-Computer-Vision)#p5js--computer-vision)
  
 ### Overview of Physical Computing Creative Tools
 
