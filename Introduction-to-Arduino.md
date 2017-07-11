@@ -21,6 +21,8 @@
 * [4.7 Step 7. Link push button to digital pin2](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#47-step-7-link-push-button-to-digital-pin2)
 * [4.8 Step 8. Add code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#48-step-8-add-code)
 * [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#49-step-9-run-the-code)    
+* [4.10 TrafficLight Crossroad]()    
+
 
 [5. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)
 
@@ -150,7 +152,11 @@ void loop() {
  * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_3.png)Upload and Run.    
  * Save it. Otherwise, it wouldn't works.    
  * ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_4.png)Open serial monitor to read the data.    
-![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_2.png)
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/step%208_2.png)    
+
+#### 4.10 TrafficLight Crossroad    
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/TrafficLight_Crossroad.png)    
+
 ### 5. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
