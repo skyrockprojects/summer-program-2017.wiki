@@ -174,12 +174,15 @@ Quoting from [ITP Physical Computing Site](https://itp.nyu.edu/physcomp/labs/lab
 > You will need to install node.js on your computer to use p5.serialserver on the command line. Download the version for your operating system from nodejs.org and install it as you would any other application. Then open a command line interface (Terminal on OSX, Windows Powershell on Windows) and install P5.serialserver by typing the following:
 
 > sudo npm install -g p5.serialserver
+
 > The installer will ask for your password, because it’s installing serialserver globally, for all users. Windows users will not need sudo at the beginning of the command. Once the server is successfully installed, you can run it by typing
 
 > p5serial
+
 > You’ll see the following message:
 
 > p5.serialserver is running
+
 > You won’t see much else unless there’s a problem, but the program is running. To quit it, type control-C.
 
 Once you have the server running, follow the below steps:
