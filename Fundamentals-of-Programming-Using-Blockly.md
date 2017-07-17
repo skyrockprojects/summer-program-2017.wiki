@@ -27,7 +27,11 @@ Blockly is a platform created by Google that allows users to create a program wi
 ---
 
 ### 2. Creating our first program in Blockly
-Let's write our first program using Blockly. [Click here](https://blockly-games.appspot.com/turtle?lang=en&level=1) to go to the page where you will be creating programs. On the left side of the screen, you should see a square with a round circle at its bottom left corner. That little square is actually a very obedient turtle. It will follow whatever instructions we give it. We want the turtle to walk along the edges of the square and return to the same location. 
+Let's write our first program using Blockly. [Click here](https://blockly-games.appspot.com/turtle?lang=en&level=1) to go to the page where you will be creating programs. 
+
+**Note**: If the above link doesn't work, download Blockly Offline by clicking [here](https://github.com/google/blockly-games/raw/offline/generated/blockly-games-en.zip).
+
+On the left side of the screen, you should see a square with a round circle at its bottom left corner. That little square is actually a very obedient turtle. It will follow whatever instructions we give it. We want the turtle to walk along the edges of the square and return to the same location. 
 Note: Each side of square is 100 units long.
 
 **Discussion**: What instructions will you give the turtle to traverse the edges and return to the same point?
