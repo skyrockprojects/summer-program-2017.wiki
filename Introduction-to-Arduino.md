@@ -23,7 +23,7 @@
 * [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#49-step-9-run-the-code)    
 * [4.10 TrafficLight Crossroad](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#410-trafficlight-crossroad)    
 
-[5. Extra Sensors](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)    
+[5. Extra Sensors](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extra-sensors)    
 
 [6. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)    
 
@@ -159,6 +159,8 @@ void loop() {
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/TrafficLight_Crossroad.png)    
 
 ### 5. Extra Sensors    
+#### 5.1 Photoresist
+![](https://skyrockprojects.sharepoint.com/sites/Projects/_layouts/15/guestaccess.aspx?guestaccesstoken=oAFrAms8SPaTjxORlsIYyDtlYVxkZUKD4bZzskq1%2fLg%3d&docid=2_19026e8d45a854f4fa1b5cd801f27a749&rev=1)
 
 ### 6. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
