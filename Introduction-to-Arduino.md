@@ -160,7 +160,7 @@ void loop() {
 
 ### 5. Extra Sensors    
 #### 5.1 Photoresist
-![](https://skyrockprojects.sharepoint.com/sites/Projects/_layouts/15/guestaccess.aspx?guestaccesstoken=oAFrAms8SPaTjxORlsIYyDtlYVxkZUKD4bZzskq1%2fLg%3d&docid=2_19026e8d45a854f4fa1b5cd801f27a749&rev=1)
+![](https://drive.google.com/file/d/0B2KB_ol0tHNsUDJuclJJVFRJNHM/view?usp=sharing)
 
 ### 6. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
