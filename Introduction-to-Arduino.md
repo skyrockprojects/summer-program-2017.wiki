@@ -160,7 +160,7 @@ void loop() {
 
 ### 5. Extra Sensors    
 #### 5.1 Photoresist
-![](https://drive.google.com/file/d/0B2KB_ol0tHNsUDJuclJJVFRJNHM/view?usp=sharing)
+![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/Input_Photoresistor_diagram.PNG)
 
 ### 6. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
