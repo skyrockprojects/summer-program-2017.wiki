@@ -23,10 +23,11 @@
 * [4.9 Step 9. Run the code](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#49-step-9-run-the-code)    
 * [4.10 TrafficLight Crossroad](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#410-trafficlight-crossroad)    
 
+[5. Extra Sensors](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)    
 
-[5. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)
+[6. Extended reading](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#5-extended-reading)    
 
-[6. How to Connect Arduino to p5.js](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#6-how-to-connect-arduino-to-p5js)    
+[7. How to Connect Arduino to p5.js](https://github.com/skyrockprojects/summer-program-2017/wiki/Introduction-to-Arduino#6-how-to-connect-arduino-to-p5js)    
 
 ---
 
@@ -157,13 +158,15 @@ void loop() {
 #### 4.10 TrafficLight Crossroad    
 ![](https://github.com/skyrockprojects/summer-program-2017/blob/master/Arduino/Intro/Assets/TrafficLight_Crossroad.png)    
 
-### 5. Extended Reading
+### 5. Extra Sensors    
+
+### 6. Extended Reading
 [What is a Circuit?](https://learn.sparkfun.com/tutorials/what-is-a-circuit)    
 [How to Use a Breadboard](https://learn.sparkfun.com/tutorials/how-to-use-a-breadboard)    
 [Resistors](https://learn.sparkfun.com/tutorials/resistors)    
 [Add Ohms](https://www.youtube.com/user/AddOhms)    
 
-### 6. How to Connect Arduino to p5.js
+### 7. How to Connect Arduino to p5.js
 This section discusses how one can use Arduino with p5.js to create graphics which you can interact with. If you are not familiar with p5.js, please refer to [this link](https://github.com/skyrockprojects/p5js-intro/wiki/Introduction-to-p5.js).
 
 Quoting from [ITP Physical Computing Site](https://itp.nyu.edu/physcomp/labs/labs-serial-communication/lab-serial-input-to-the-p5-js-ide/#Running_P5serialserver_in_commandline):
